@@ -1,0 +1,27 @@
+# Données : non redistribuées (voir donnees/LISEZMOI.md)
+donnees/*.csv
+
+# Configuration locale de Claude Code : jamais sur GitHub
+.claude/
+
+# R
+.RData
+.Rhistory
+.Rapp.history
+.Rproj.user/
+Rplots.pdf
+
+# Fichiers auxiliaires de LaTeX
+*.aux
+*.log
+*.toc
+*.out
+*.lof
+*.lot
+*.fls
+*.synctex.gz
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini

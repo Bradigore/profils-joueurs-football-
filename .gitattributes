@@ -1,0 +1,3 @@
+# Ne pas convertir les fins de ligne des données et des sorties texte
+*.csv -text
+*.txt -text
