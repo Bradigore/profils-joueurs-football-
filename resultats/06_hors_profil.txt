@@ -1,0 +1,388 @@
+Joueurs hors profil (classe != poste majoritaire, cos2 plan 1-2 > 0,5),
+ triés par distance au centre de leur poste
+                         Joueur            Club Poste                Classe
+                  Achraf Hakimi       Paris S-G    DF             Créateurs
+                  Florian Wirtz      Leverkusen MF,FW             Créateurs
+                Ademola Lookman        Atalanta MF,FW             Créateurs
+                   Nuno Tavares           Lazio    DF             Créateurs
+           Charles De Ketelaere        Atalanta MF,FW             Créateurs
+               Jeremie Frimpong      Leverkusen DF,MF             Créateurs
+                  Jamal Musiala   Bayern Munich    MF             Créateurs
+                Alphonso Davies   Bayern Munich    DF             Créateurs
+                  Luis Henrique       Marseille DF,FW             Créateurs
+              Zakaria Aboukhlal        Toulouse MF,FW         Avant-centres
+                 Antoine Joujou        Le Havre MF,FW             Créateurs
+                Kevin De Bruyne Manchester City MF,FW             Créateurs
+                    Nuno Mendes       Paris S-G    DF             Créateurs
+            Leonardo Spinazzola          Napoli DF,FW             Créateurs
+                  Álex Grimaldo      Leverkusen    DF             Créateurs
+                  Konrad Laimer   Bayern Munich    DF         Constructeurs
+                      Raúl Moro      Valladolid MF,FW             Créateurs
+                  Diego Moreira      Strasbourg DF,MF             Créateurs
+                Martin Ødegaard         Arsenal    MF             Créateurs
+             Alejandro Garnacho  Manchester Utd MF,FW             Créateurs
+                  Takefusa Kubo   Real Sociedad MF,FW             Créateurs
+                   Jeremie Boga            Nice MF,FW             Créateurs
+                Denzel Dumfries           Inter DF,FW         Avant-centres
+         Trent Alexander-Arnold       Liverpool    DF         Constructeurs
+                   Ismaila Sarr  Crystal Palace    MF         Avant-centres
+                  Shavy Babicka        Toulouse MF,FW         Avant-centres
+                  Thiago Almada            Lyon MF,FW             Créateurs
+                    Cole Palmer         Chelsea MF,FW             Créateurs
+     Alexis Saelemaekers (Roma)            Roma DF,FW             Créateurs
+                Lazar Samardzic        Atalanta    MF             Créateurs
+                   Andrei Ratiu  Rayo Vallecano    DF             Créateurs
+             Eliesse Ben Seghir          Monaco MF,FW             Créateurs
+                  Matheus Nunes Manchester City DF,MF             Créateurs
+                     Ado Onaiwu         Auxerre MF,FW         Avant-centres
+             Nico Schlotterbeck        Dortmund    DF         Constructeurs
+                     Yann Gboho        Toulouse MF,FW             Créateurs
+                           Isco           Betis    MF             Créateurs
+                 Angelo Fulgini            Lens MF,FW             Créateurs
+                   Fermin López       Barcelona MF,FW             Créateurs
+                    Daley Blind          Girona    DF         Constructeurs
+                    Amad Diallo  Manchester Utd MF,FW             Créateurs
+         Daniel Maldini (Monza)           Monza MF,FW         Avant-centres
+                  Chris Führich       Stuttgart MF,FW             Créateurs
+                  Matheus Cunha          Wolves MF,FW             Créateurs
+               Giovanni Fabbian         Bologna    MF         Avant-centres
+            Stephan El Shaarawy            Roma DF,MF             Créateurs
+                   Nadir Zortea        Cagliari DF,MF         Avant-centres
+                    Aron Dønnum        Toulouse DF,MF             Créateurs
+      Marshall Munetsi (Wolves)          Wolves MF,FW         Avant-centres
+                   Dilane Bakwa      Strasbourg MF,DF             Créateurs
+                  Alassane Pléa        Gladbach MF,FW             Créateurs
+                  Thomas Müller   Bayern Munich MF,FW             Créateurs
+                   Tomáš Souček        West Ham    MF         Avant-centres
+                  Ansgar Knauff  Eint Frankfurt MF,DF             Créateurs
+                 Jamie Leweling       Stuttgart MF,FW             Créateurs
+                           Dodô      Fiorentina    DF             Créateurs
+                   Matìas Soulé            Roma MF,DF             Créateurs
+               Dejan Kulusevski       Tottenham MF,FW             Créateurs
+                      Dani Olmo       Barcelona MF,FW             Créateurs
+                   Nathan Tella      Leverkusen MF,FW         Avant-centres
+       Marshall Munetsi (Reims)           Reims    MF         Avant-centres
+                     Unai Gómez   Athletic Club MF,FW         Avant-centres
+                   Eberechi Eze  Crystal Palace MF,FW             Créateurs
+               Gianluca Gaetano        Cagliari MF,FW         Avant-centres
+                    Samuel Lino Atlético Madrid MF,DF             Créateurs
+                  Mattia Felici        Cagliari MF,FW             Créateurs
+                   Yann Karamoh          Torino MF,FW             Créateurs
+                     Arda Güler     Real Madrid MF,FW             Créateurs
+                   Oihan Sancet   Athletic Club    MF             Créateurs
+         Maximilian Mittelstädt       Stuttgart    DF         Constructeurs
+                   Carles Pérez          Getafe MF,FW         Avant-centres
+                Takumi Minamino          Monaco MF,FW             Créateurs
+                    Xavi Simons      RB Leipzig    MF             Créateurs
+                  Romano Schmid   Werder Bremen    MF             Créateurs
+                  Gaëtan Perrin         Auxerre MF,FW             Créateurs
+                          Jofre        Espanyol MF,FW             Créateurs
+                  Ruben Aguilar            Lens DF,MF         Constructeurs
+          Przemysław Frankowski            Lens    DF         Constructeurs
+                 Julian Ryerson        Dortmund    DF         Constructeurs
+               Miguel Gutiérrez          Girona DF,MF             Créateurs
+                   Antonio Nusa      RB Leipzig MF,DF             Créateurs
+                Nicolai Remberg   Holstein Kiel    MF Défenseurs de surface
+                  Dwight McNeil         Everton MF,FW             Créateurs
+                 Omar Mascarell        Mallorca    MF Défenseurs de surface
+                  Julian Brandt        Dortmund    MF             Créateurs
+                Andrej Kramarić      Hoffenheim MF,FW             Créateurs
+                 James Maddison       Tottenham    MF             Créateurs
+              Ander Barrenetxea   Real Sociedad MF,FW             Créateurs
+                   Stanko Jurić      Valladolid    MF Défenseurs de surface
+                Andrea Cambiaso        Juventus DF,FW         Constructeurs
+                     Phil Foden Manchester City MF,FW             Créateurs
+               Giovani Lo Celso           Betis MF,FW             Créateurs
+                Kieran Trippier   Newcastle Utd    DF         Constructeurs
+                  Lucas Vázquez     Real Madrid    DF         Constructeurs
+                    Yeremi Pino      Villarreal MF,FW             Créateurs
+                   Ludovic Blas          Rennes MF,FW             Créateurs
+                   Jens Odgaard         Bologna MF,FW         Avant-centres
+               Georginio Rutter        Brighton MF,FW         Avant-centres
+                Mitchell Weiser   Werder Bremen DF,MF         Constructeurs
+            Hamed Junior Traorè         Auxerre    MF             Créateurs
+                Justin Kluivert     Bournemouth    MF             Créateurs
+               Giuliano Simeone Atlético Madrid    MF             Créateurs
+                 Destiny Udogie       Tottenham    DF         Constructeurs
+               Andrew Robertson       Liverpool    DF         Constructeurs
+             Jean Mattéo Bahoya  Eint Frankfurt MF,FW             Créateurs
+                    Boulaye Dia           Lazio MF,FW         Avant-centres
+                Mauro Arambarri          Getafe    MF         Avant-centres
+                 Nemanja Gudelj         Sevilla MF,DF Défenseurs de surface
+                    Diego López        Valencia MF,FW             Créateurs
+                 Gonçalo Guedes          Wolves MF,FW             Créateurs
+                   Iván Sánchez      Valladolid MF,FW             Créateurs
+             Alessandro Bastoni           Inter    DF         Constructeurs
+               Sebastian Nanasi      Strasbourg MF,FW             Créateurs
+                   Julian Weigl        Gladbach    MF Défenseurs de surface
+          Amine Gouiri (Rennes)          Rennes MF,FW         Avant-centres
+             Badredine Bouanani            Nice MF,FW             Créateurs
+                 Joško Gvardiol Manchester City    DF         Constructeurs
+          Þórir Jóhann Helgason           Lecce    MF         Avant-centres
+            Gabriel Gudmundsson           Lille    DF         Constructeurs
+                    Djed Spence       Tottenham    DF         Constructeurs
+                  Gabriel Suazo        Toulouse    DF         Constructeurs
+                    Nicolás Paz            Como MF,FW             Créateurs
+            Edimilson Fernandes           Brest MF,DF Défenseurs de surface
+                   Jules Koundé       Barcelona    DF         Constructeurs
+               Omari Hutchinson    Ipswich Town MF,FW             Créateurs
+                Marcos Llorente Atlético Madrid DF,MF         Constructeurs
+                Carlo Boukhalfa       St. Pauli    MF         Avant-centres
+                     Ryan Yates Nott'ham Forest    MF Défenseurs de surface
+             Dominik Szoboszlai       Liverpool    MF             Créateurs
+              Marco Brescianini        Atalanta    MF             Créateurs
+                 Emmanuel Gyasi          Empoli DF,FW         Avant-centres
+                   Hugo Álvarez      Celta Vigo MF,DF             Créateurs
+                 Robert Andrich      Leverkusen MF,DF Défenseurs de surface
+                    Merlin Röhl        Freiburg MF,FW         Avant-centres
+                Jefferson Lerma  Crystal Palace MF,DF Défenseurs de surface
+                    Enzo Millot       Stuttgart MF,FW             Créateurs
+                     Paul Nebel        Mainz 05    MF             Créateurs
+          Luis Rioja (Valencia)        Valencia MF,FW             Créateurs
+                    Fran Garcia     Real Madrid    DF         Constructeurs
+         Hákon Arnar Haraldsson           Lille MF,FW             Créateurs
+                 Matteo Ruggeri        Atalanta    DF         Constructeurs
+                    Eric García       Barcelona DF,MF         Constructeurs
+                        Ismaily           Lille    DF         Constructeurs
+                 Amadou Haidara      RB Leipzig    MF Défenseurs de surface
+                  Fabio Miretti           Genoa MF,FW             Créateurs
+          Isaac Palazón Camacho  Rayo Vallecano MF,FW             Créateurs
+              Lisandro Martínez  Manchester Utd    DF         Constructeurs
+                    Eren Dinkçi        Freiburg MF,FW             Créateurs
+                     Malo Gusto         Chelsea    DF         Constructeurs
+                    Joe Willock   Newcastle Utd MF,FW             Créateurs
+                Jeong Woo-yeong    Union Berlin MF,FW             Créateurs
+                Óscar de Marcos   Athletic Club    DF         Constructeurs
+                   Kiko Femenía      Villarreal    DF         Constructeurs
+                 Yuri Berchiche   Athletic Club    DF         Constructeurs
+              Alejandro Francés          Girona    DF         Constructeurs
+                     Kenny Lala           Brest    DF         Constructeurs
+           Michael Amir Murillo       Marseille    DF         Constructeurs
+                 Sead Kolašinac        Atalanta    DF         Constructeurs
+                 Facundo Medina            Lens    DF         Constructeurs
+                 Bernardo Silva Manchester City MF,FW             Créateurs
+             Bilal El Khannouss  Leicester City MF,FW             Créateurs
+                 Jurriën Timber         Arsenal    DF         Constructeurs
+                     Lewis Hall   Newcastle Utd    DF         Constructeurs
+           Valentino Livramento   Newcastle Utd    DF         Constructeurs
+            Giovanni Di Lorenzo          Napoli    DF         Constructeurs
+                 Arnau Martinez          Girona DF,MF         Constructeurs
+                     Andy Diouf            Lens    MF             Créateurs
+               Pervis Estupiñán        Brighton    DF         Constructeurs
+                Ramy Bensebaini        Dortmund    DF         Constructeurs
+                 Djibril Sidibé        Toulouse    DF         Constructeurs
+             Nicolás Tagliafico            Lyon    DF         Constructeurs
+                    Timo Becker   Holstein Kiel    DF         Constructeurs
+           Lutsharel Geertruida      RB Leipzig    DF         Constructeurs
+                     Pedro Díaz  Rayo Vallecano    MF             Créateurs
+                        Emerson           Milan    DF         Constructeurs
+                     Álex Valle            Como    DF         Constructeurs
+                Kristoffer Ajer       Brentford    DF         Constructeurs
+                    Mika Mármol      Las Palmas    DF         Constructeurs
+                Youssouf Sabaly           Betis    DF         Constructeurs
+                    Tim Oermann          Bochum    DF         Constructeurs
+                Mathías Olivera          Napoli    DF         Constructeurs
+                     Léo Pétrot   Saint-Étienne    DF         Constructeurs
+                  Moussa Diarra          Alavés    DF         Constructeurs
+                 Nnamdi Collins  Eint Frankfurt    DF         Constructeurs
+               Flavius Daniliuc   Hellas Verona    DF         Constructeurs
+                   Joël Veltman        Brighton    DF         Constructeurs
+                      Ben White         Arsenal    DF         Constructeurs
+                    Iván Balliu  Rayo Vallecano    DF         Constructeurs
+                 Marc Cucurella         Chelsea    DF         Constructeurs
+                     Borna Sosa          Torino    DF         Constructeurs
+ Sebastian Walukiewicz (Torino)          Torino    DF         Constructeurs
+              Ricardo Rodríguez           Betis    DF         Constructeurs
+ cos2 dist      npxG90     PrgR90    PrgC90 Passes90   Degag90
+ 0.75 5.86 0.126331075 11.9361084 4.0513069 93.22362 0.7841239
+ 0.84 5.50 0.233517652 11.8290089 5.0148873 66.95449 0.2296895
+ 0.88 5.37 0.380507343 12.6568758 5.6875834 37.81041 0.2002670
+ 0.64 5.01 0.058718861  5.3380783 5.2313167 55.62278 2.3487544
+ 0.78 4.68 0.317391304  9.1739130 4.6956522 43.26087 0.3913043
+ 0.73 4.66 0.159464131 10.5790838 3.8893691 36.56007 0.8556612
+ 0.67 4.62 0.465517241  7.8086763 3.5539488 47.15239 0.2502781
+ 0.73 4.60 0.069230769  8.0769231 4.6730769 73.38462 1.2692308
+ 0.67 4.60 0.144661309  9.6440873 2.8932262 49.15040 1.0332951
+ 0.86 4.56 0.407154129  7.7643346 1.6096791 16.52288 0.4260915
+ 0.57 4.51 0.057264051  8.1124072 4.1993637 24.90986 1.8133616
+ 0.54 4.50 0.269682726  7.9318449 2.6968273 63.24324 0.5287897
+ 0.74 4.45 0.118138425  5.7995227 3.1145585 79.90453 1.9868735
+ 0.67 4.36 0.047462096  4.8055372 4.9241925 53.09822 1.8391562
+ 0.51 4.28 0.085356601  8.6039454 2.9362671 71.49469 1.4681335
+ 0.71 4.20 0.111241907  5.9858740 4.6085933 64.89111 1.2713361
+ 0.82 4.12 0.157624947  7.3045707 4.3058522 30.64075 0.7689022
+ 0.50 4.11 0.070093458  8.5864486 3.4696262 46.50701 2.2780374
+ 0.56 4.10 0.154838710  5.9612903 3.5612903 58.02581 0.2322581
+ 0.71 4.09 0.298772169 11.8690314 5.7708049 33.68349 0.4502046
+ 0.74 4.05 0.136593592  8.2715008 5.0463744 36.50084 0.4932546
+ 0.77 4.01 0.196394687  6.4041746 5.4648956 33.98482 0.1707780
+ 0.66 4.01 0.260589812  8.3485255 2.6541555 40.10188 1.2546917
+ 0.61 3.94 0.072304440  3.5771670 1.9408034 75.00634 2.0930233
+ 0.75 3.94 0.355219476  6.0752490 2.4898561 24.63298 1.3279233
+ 0.82 3.87 0.295952782  9.2580101 2.7318718 22.15852 0.3035413
+ 0.68 3.85 0.189274448  4.7318612 3.5962145 70.78864 0.5678233
+ 0.74 3.85 0.375117518  5.2742087 3.3845190 41.74240 0.5640865
+ 0.75 3.84 0.161987041  8.8120950 2.5269978 50.08639 0.5183585
+ 0.88 3.83 0.153977759  7.6218991 4.1573995 53.27630 0.4619333
+ 0.62 3.73 0.052854812  4.9037520 3.5823817 51.65090 2.1435563
+ 0.92 3.72 0.210857143  8.7428571 4.3714286 48.90857 0.2057143
+ 0.63 3.72 0.064516129  9.4086022 3.3870968 66.34409 2.0430108
+ 0.66 3.69 0.376175549  6.9592476 1.5987461 30.94044 1.1285266
+ 0.58 3.68 0.059031282  0.6357215 1.6801211 94.45005 3.5872856
+ 0.85 3.67 0.208315474  7.2910416 4.4749250 24.84355 0.1543078
+ 0.62 3.63 0.226890756  6.5158371 2.2107304 68.24176 0.4072398
+ 0.67 3.62 0.206698565  9.7320574 2.4976077 56.15311 0.2583732
+ 0.72 3.62 0.402555911  7.7635783 2.2284345 48.52236 0.2156550
+ 0.73 3.61 0.016187050  1.9748201 2.2985612 84.49640 3.0431655
+ 0.78 3.61 0.222514466  9.4687007 5.1604419 44.92898 0.8995266
+ 0.72 3.60 0.330781011  4.5482389 2.8254211 26.32466 0.8269525
+ 0.75 3.59 0.131751641  9.1771832 5.1792024 45.56790 0.8632004
+ 0.84 3.57 0.298036196  5.5795148 3.8814016 39.26454 0.7970735
+ 0.77 3.54 0.202346041  3.7829912 1.2316716 18.47507 0.3519062
+ 0.72 3.54 0.221311475  6.3114754 3.4426230 41.31148 1.0655738
+ 0.55 3.54 0.102838187  4.7769996 2.2889790 27.43457 1.5591596
+ 0.63 3.52 0.070286352  4.7526962 3.1461510 40.59874 1.2383786
+ 0.67 3.51 0.275510204  2.9220779 0.7513915 17.69944 1.5027829
+ 0.89 3.48 0.169403284  8.9747697 3.8566280 39.97197 0.9731678
+ 0.61 3.48 0.312302839  6.6719243 2.4132492 37.61830 0.3312303
+ 0.57 3.45 0.279183673 10.5061224 1.7632653 46.35918 1.0285714
+ 0.79 3.45 0.234904558  2.3841060 0.3155434 33.97351 2.9801325
+ 0.69 3.43 0.276142768  8.2279274 2.9868503 30.65748 1.3525360
+ 0.72 3.43 0.086590499  8.8755262 2.9765484 31.38906 0.9200241
+ 0.53 3.42 0.041652893  5.7421488 4.2545455 51.41157 1.7256198
+ 0.85 3.41 0.151600225  9.6518810 4.2448063 48.25940 1.2633352
+ 0.91 3.37 0.158225199  7.9112599 4.5207200 33.64169 0.3767267
+ 0.72 3.35 0.363861386  7.2029703 2.4504950 47.59901 0.8168317
+ 0.81 3.34 0.205298013  8.6092715 2.5165563 22.71523 0.6622517
+ 0.66 3.33 0.212765957  2.5531915 0.4255319 20.42553 1.8617021
+ 0.77 3.30 0.133177570  3.4345794 1.3317757 21.37850 1.0514019
+ 0.77 3.29 0.309505410  5.3207110 2.3995363 36.41036 0.3477589
+ 0.67 3.29 0.437066402  7.3141724 0.9811695 31.84341 0.7135778
+ 0.80 3.29 0.347938144 10.3801546 4.1752577 47.60954 0.7538660
+ 0.54 3.27 0.058378378  7.2972973 3.7945946 26.95135 0.6810811
+ 0.65 3.26 0.103250478  6.8833652 3.1835564 24.26386 0.4302103
+ 0.73 3.20 0.237600000  6.1920000 2.4480000 63.79200 0.5760000
+ 0.62 3.20 0.405555556  6.3888889 2.8888889 31.61111 0.3333333
+ 0.73 3.19 0.032806804  5.6500608 2.2600243 74.17983 3.4993925
+ 0.55 3.17 0.150943396  4.8427673 1.9496855 21.13208 1.3836478
+ 0.65 3.16 0.359031824  7.7857463 2.0573734 29.69072 0.8068131
+ 0.85 3.16 0.213488372  7.7441860 3.5581395 50.27442 0.7953488
+ 0.67 3.15 0.111150318  6.3832040 3.3980240 52.81228 0.2858151
+ 0.77 3.13 0.204013378  4.1806020 2.7759197 34.48161 0.1337793
+ 0.62 3.12 0.103926097  6.4849885 2.7020785 21.82448 1.2055427
+ 0.67 3.11 0.064056940  8.0871886 2.5622776 67.50000 1.8416370
+ 0.70 3.10 0.045421774  6.1643836 2.1413122 70.85797 1.8168709
+ 0.71 3.09 0.027888446  5.4183267 2.6294821 57.64940 1.0358566
+ 0.61 3.07 0.058584215  7.2864117 2.3067535 54.99593 1.2449146
+ 0.72 3.05 0.092426187  7.1052632 3.2926829 32.69576 0.6354300
+ 0.80 3.03 0.055854365  1.1543235 0.9309061 36.11916 3.7236243
+ 0.63 3.01 0.072210066  5.2516411 2.4945295 40.63457 0.1312910
+ 0.51 3.00 0.022590361  0.5421687 0.4518072 43.50904 2.6656627
+ 0.61 2.99 0.187581416  7.7768129 2.3838472 47.24707 0.5080330
+ 0.56 2.99 0.308998916  6.5702927 2.4394651 42.73943 0.3577882
+ 0.65 2.98 0.288557214  4.7263682 2.2388060 62.48756 0.9452736
+ 0.66 2.95 0.114014252 10.8313539 3.0641330 37.69596 1.1401425
+ 0.71 2.95 0.041642568  0.4164257 0.2602660 39.30017 2.7067669
+ 0.72 2.94 0.028365601  4.9437190 3.1607384 67.55065 1.3777578
+ 0.56 2.92 0.263365222  6.4828362 2.5323579 47.65898 0.3545301
+ 0.60 2.91 0.148249828  4.0768703 1.6060398 59.91764 0.1853123
+ 0.65 2.91 0.006875477  3.9877769 1.7876241 86.35600 3.3689840
+ 0.54 2.91 0.057560530  7.9762449 1.5212426 66.77021 1.4390132
+ 0.56 2.87 0.181489142  9.9120993 1.9544984 32.94726 0.8376422
+ 0.96 2.86 0.196249455  7.2219799 3.2577410 36.81640 0.4317488
+ 0.80 2.86 0.165983607  4.5645492 1.6137295 23.05328 0.5532787
+ 0.61 2.84 0.250000000  4.2934783 2.2826087 19.29348 0.7065217
+ 0.68 2.84 0.169456067  6.2761506 2.0397490 48.89121 1.9142259
+ 0.79 2.81 0.339703774  6.2780698 2.8380315 27.52031 0.4730053
+ 0.89 2.81 0.215384615  6.6538462 3.1153846 30.07692 0.9230769
+ 0.74 2.81 0.102803738  8.8317757 3.2242991 37.14953 1.0280374
+ 0.59 2.81 0.014033264  4.3970894 2.5259875 52.15696 1.6839917
+ 0.59 2.79 0.043513296  3.9161966 2.3207091 68.35214 1.9580983
+ 0.53 2.78 0.185667752  9.0879479 2.3452769 34.20195 0.9771987
+ 0.51 2.77 0.293523197  4.7129077 0.9508498 24.43271 0.6614607
+ 0.69 2.76 0.196166855  1.8602029 0.5749718 27.05750 1.5558061
+ 0.85 2.75 0.028880866  0.1805054 0.5054152 49.49458 3.3935018
+ 0.84 2.72 0.217025941  7.2013153 2.4990866 31.00840 0.4932408
+ 0.79 2.71 0.289447236  7.1457286 3.7085427 31.56784 0.3618090
+ 0.66 2.68 0.044871795  5.9615385 3.8461538 37.88462 0.6410256
+ 0.58 2.67 0.030861552  3.2018860 2.3917703 85.83369 2.0060009
+ 0.61 2.67 0.277645942  5.4247746 2.2638823 34.68439 0.7688657
+ 0.82 2.66 0.021867407  0.2811524 0.3436307 55.07463 2.6865672
+ 0.52 2.65 0.303760849  5.4676953 1.9093539 30.72324 0.4339441
+ 0.76 2.62 0.155595996  7.6160146 3.8489536 35.21383 0.3275705
+ 0.62 2.61 0.118095819  3.3231614 2.4992371 74.72994 3.3506256
+ 0.55 2.60 0.093425606  4.5155709 1.5570934 30.75260 0.8564014
+ 0.55 2.56 0.035294118  5.7983193 3.5798319 53.19328 2.0672269
+ 0.53 2.56 0.030133929  3.5156250 2.9631696 58.30915 3.7165179
+ 0.52 2.56 0.033287101  4.9098474 1.7475728 51.92788 1.6643551
+ 0.69 2.55 0.284704131  5.7275772 2.5790845 41.23186 0.5359137
+ 0.53 2.53 0.032579186  0.2443439 0.5701357 46.58824 3.0950226
+ 0.63 2.53 0.062188100  6.5642994 1.5201536 73.93474 2.3493282
+ 0.65 2.50 0.101045296  5.5400697 3.3797909 30.83624 0.5226481
+ 0.61 2.47 0.028651015  5.4078790 2.9367290 55.97692 1.8265022
+ 0.52 2.46 0.082017011  2.4058323 0.5467801 25.53463 1.3669502
+ 0.72 2.42 0.108093995  0.7519582 0.8459530 35.62402 2.8668407
+ 0.55 2.39 0.263749498  4.5885187 2.6013649 47.76395 0.6864713
+ 0.56 2.37 0.281533804  6.2663976 4.1775984 38.14329 0.5449041
+ 0.55 2.37 0.109107864  3.0214486 0.6154803 30.32639 2.1541809
+ 0.54 2.35 0.143129771  9.7900763 4.2366412 57.99618 1.6603053
+ 0.53 2.35 0.073216521  0.9574468 0.4505632 55.08135 1.2953692
+ 0.58 2.33 0.074611399  5.5958549 1.8652850 23.31606 0.1865285
+ 0.54 2.32 0.043535620  1.0290237 0.5145119 44.36675 3.1662269
+ 0.63 2.29 0.327183939  6.0065111 2.1486706 55.67010 0.2930005
+ 0.84 2.26 0.222601279  8.4051173 2.5714286 44.78891 1.1513859
+ 0.59 2.25 0.054044507  7.2483221 2.9565525 38.53055 1.3987990
+ 0.53 2.24 0.037309995  7.3376324 3.2335329 64.29756 2.7775219
+ 0.89 2.23 0.194871795  7.3333333 2.6666667 48.51282 0.3076923
+ 0.66 2.23 0.010279840  5.3455168 3.0839520 67.58995 2.5699600
+ 0.64 2.21 0.132183908  1.2643678 1.0344828 77.01149 2.3563218
+ 0.60 2.19 0.069690265  5.0774336 1.4933628 62.92035 4.8783186
+ 0.77 2.17 0.095454545  1.6363636 0.4772727 61.50000 3.8181818
+ 0.72 2.16 0.166368515  5.3667263 1.7710197 30.42934 0.6976744
+ 0.52 2.13 0.195652174  5.1202590 1.2488437 42.25254 0.5411656
+ 0.87 2.12 0.066818961  0.3597944 1.1821816 68.97773 2.9297544
+ 0.67 2.11 0.082775920  5.3428094 2.4832776 29.64883 0.5267559
+ 0.76 2.10 0.082169710  4.1084855 2.4167562 66.94415 2.3684211
+ 0.59 2.08 0.132596685  7.1270718 3.1491713 30.08287 0.5801105
+ 0.59 2.00 0.199524941  6.6270784 2.2802850 36.05701 0.7838480
+ 0.52 1.96 0.057544757  4.4884910 1.4961637 58.12020 2.0140665
+ 0.75 1.94 0.016165245  1.7781769 2.1014818 60.86215 2.5056129
+ 0.62 1.91 0.026418787  2.9060665 1.8933464 61.55577 3.1702544
+ 0.83 1.91 0.015345269  1.6112532 1.3810742 62.37852 3.9897698
+ 0.51 1.89 0.020104244  3.0491437 1.9434103 60.17870 2.5130305
+ 0.57 1.86 0.055395979  3.6930652 1.5880181 70.24210 2.5851457
+ 0.68 1.85 0.037834997  2.2228061 2.4592748 60.29953 2.5065686
+ 0.77 1.85 0.063704286  1.4864333 1.6279984 66.85411 2.4773889
+ 0.83 1.83 0.131460674  6.7415730 3.4044944 60.10112 1.0786517
+ 0.64 1.81 0.053620532  3.6709441 3.0109991 43.84510 0.4124656
+ 0.59 1.78 0.044683492  3.8725693 2.1224659 51.94456 1.6383947
+ 0.57 1.72 0.016445866  3.2891731 1.6857012 65.45455 3.0835998
+ 0.54 1.65 0.009507042  3.7711268 2.6302817 52.06690 3.4225352
+ 0.50 1.64 0.075675676  4.4054054 1.3513514 60.43243 2.2972973
+ 0.86 1.61 0.041158537  3.4984756 1.4062500 63.62424 2.6067073
+ 0.65 1.56 0.117303371  3.8022472 3.3168539 43.20000 0.7280899
+ 0.63 1.56 0.044962531  4.1965029 2.2106578 60.32473 2.4354704
+ 0.73 1.54 0.057863501  2.5816024 1.1572700 65.78635 3.8278932
+ 0.54 1.43 0.017134698  2.1418372 0.6853879 54.70252 2.7415516
+ 0.57 1.43 0.141955836  3.8328076 1.4668770 63.31230 2.6025237
+ 0.53 1.42 0.051533742  1.3987730 1.0306748 37.76687 4.0490798
+ 0.87 1.40 0.063583815  1.9653179 1.2138728 64.10405 3.4104046
+ 0.67 1.36 0.118909992  3.6416185 2.0066061 42.06441 0.5202312
+ 0.57 1.25 0.026143791  4.6405229 1.5032680 59.41176 3.6601307
+ 0.58 1.19 0.026213592  2.6213592 1.6601942 57.75728 3.6699029
+ 0.55 1.14 0.062586926  2.7538248 1.6898470 40.30598 3.1293463
+ 0.56 1.13 0.015006253  2.3259692 1.2380158 56.08587 4.5393914
+ 0.50 1.11 0.011385199  3.5863378 1.4231499 56.58444 2.2770398
+ 0.61 1.05 0.008133755  0.6507004 0.6100316 38.06597 2.6028016
+ 0.83 1.01 0.041772152  2.3544304 1.7468354 60.00000 2.8101266
+ 0.64 0.95 0.020501139  3.4168565 0.9567198 47.32346 3.5193622
+ 0.66 0.86 0.000000000  1.4951768 0.5787781 40.27331 2.2186495
+ 0.64 0.83 0.048354600  2.5386165 1.8132975 53.67361 4.4728005
+ 0.53 0.70 0.008964143  0.7171315 0.7171315 40.24900 2.4203187
+ 0.69 0.69 0.026517384  1.8031821 1.6971126 49.26930 3.5002946
+ 0.56 0.63 0.037562604  3.1552588 1.7278798 51.98664 3.3055092
+ 0.55 0.59 0.000000000  1.5750000 0.6000000 48.67500 2.9250000
+ 0.59 0.57 0.084337349  3.5240964 1.0542169 57.71084 2.8614458
+ 0.62 0.53 0.022861981  3.7341236 0.9906859 52.27773 2.5148180
+ 0.81 0.42 0.021673691  1.6797110 1.3546057 50.82480 3.2510536
+ 0.57 0.29 0.014128728  2.2605965 1.3422292 52.55887 3.6028257

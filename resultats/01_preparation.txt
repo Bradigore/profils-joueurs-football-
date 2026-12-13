@@ -1,0 +1,63 @@
+[1] 2854  165
+[1] 2854   42
+[1] 0
+[1] 152
+[1] 147
+               Joueur Naiss            Club Minutes
+655            Danilo  2001 Nott'ham Forest     275
+656            Danilo  1991        Juventus     581
+1036 Nicolás González  2002 Manchester City     760
+1037 Nicolás González  1998        Juventus    1750
+1359      Joshua King  2007          Fulham     130
+1360      Joshua King  1992        Toulouse    1673
+1516      David López  2003        Mallorca     169
+1517      David López  1989          Girona    2429
+2227            Rodri  1996 Manchester City      73
+2228            Rodri  2000           Betis     118
+[1] 0
+[1] 0
+[1] 0
+[1] 2854   41
+
+   DF DF,FW DF,MF    FW FW,DF FW,MF    GK    MF MF,DF MF,FW 
+  859    53   110   371    24   325   212   589    81   230 
+
+  GK   DF   MF   FW 
+ 212 1022  900  720 
+
+    Bundesliga        La Liga        Ligue 1 Premier League        Serie A 
+           492            601            553            574            634 
+[1] 96
+[1] 113
+
+Autres    ENG    ESP    FRA    GER    ITA   <NA> 
+  1403    224    415    346    232    227      7 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.     NAs 
+  15.00   22.00   25.00   25.02   28.00   41.00       8 
+25% 75% 
+ 22  28 
+
+      Jeune    Confirme Experimente        <NA> 
+        903        1299         644           8 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+    1.0   317.2  1052.5  1211.5  1996.8  3420.0 
+[1] 354
+[1] 2854   65
+[1] 1570
+[1] 1450   65
+
+ DF  MF  FW 
+617 490 343 
+
+    Bundesliga        La Liga        Ligue 1 Premier League        Serie A 
+           259            313            266            296            316 
+      Buts90     ButsHP90         PD90       npxG90        xAG90       Tirs90 
+           0            0            0            0            0            0 
+    Passes90 PassesCles90       PrgP90       PrgC90       PrgR90    Touches90 
+           0            0            0            0            0            0 
+   SurfAdv90   Dribbles90     Tacles90      Inter90    Contres90      Degag90 
+           0            0            0            0            0            0 
+     Recup90   DuelsAer90         CJ90   TirsCadPct    PassesPct  DribblesPct 
+           0            0            0            4            0           15 
+ DuelsAerPct          Age 
+           0            0 

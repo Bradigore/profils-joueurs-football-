@@ -1,0 +1,213 @@
+
+--- ButsHP90 : valeurs au-delà des moustaches ---
+                                PosteSimple            Club Minutes  ButsHP90
+Alexander Sørloth                        FW Atlético Madrid    1566 1.0919540
+Patrik Schick                            FW      Leverkusen    1684 1.0688836
+Ousmane Dembélé                          FW       Paris S-G    1730 1.0404624
+Mika Biereth                             FW          Monaco    1228 0.8794788
+Ayoze Pérez                              FW      Villarreal    1970 0.8680203
+Amine Gouiri (Marseille)                 FW       Marseille    1048 0.8587786
+Ferrán Torres                            FW       Barcelona    1106 0.8137432
+Robert Lewandowski                       FW       Barcelona    2667 0.8098988
+Omar Marmoush (Eint Frankfurt)           FW  Eint Frankfurt    1448 0.8080110
+Mateo Retegui                            FW        Atalanta    2383 0.7931179
+Rodrigo Muniz                            FW          Fulham     964 0.7468880
+Kylian Mbappé                            FW     Real Madrid    2907 0.7430341
+Ermedin Demirović                        FW       Stuttgart    1855 0.7277628
+Victor Boniface                          FW      Leverkusen    1008 0.7142857
+Myron Boadu                              FW          Bochum    1042 0.6909789
+Jonathan Burkardt                        FW        Mainz 05    2109 0.6827881
+Gonçalo Ramos                            FW       Paris S-G    1066 0.6754221
+Cristhian Stuani                         FW          Girona    1078 0.6679035
+Oihan Sancet                             MF   Athletic Club    1620 0.6666667
+Pedro                                    FW           Lazio    1102 0.6533575
+Harry Kane                               FW   Bayern Munich    2381 0.6425871
+Erling Haaland                           FW Manchester City    2736 0.6250000
+Serhou Guirassy                          FW        Dortmund    2598 0.6235566
+Alexander Isak                           FW   Newcastle Utd    2756 0.6204644
+Leroy Sané                               FW   Bayern Munich    1637 0.6047648
+Jamal Musiala                            MF   Bayern Munich    1798 0.6006674
+Dani Olmo                                MF       Barcelona    1212 0.5940594
+Yoane Wissa                              FW       Brentford    2919 0.5858171
+Bradley Barcola                          FW       Paris S-G    2181 0.5777166
+Andrej Ilic                              FW    Union Berlin     937 0.5763074
+Assane Diao (Como)                       FW            Como    1252 0.5750799
+Riccardo Orsolini                        FW         Bologna    1878 0.5750799
+Marcus Thuram                            FW           Inter    2200 0.5727273
+Lucas Stassin                            FW   Saint-Étienne    1887 0.5723370
+Ademola Lookman                          MF        Atalanta    2247 0.5607477
+Nick Woltemade                           FW       Stuttgart    1622 0.5548705
+Moise Kean                               FW      Fiorentina    2615 0.5506692
+Emanuel Emegha                           FW      Strasbourg    2293 0.5494985
+Randal Kolo Muani (Juventus)             FW        Juventus    1160 0.5431034
+Omar Marmoush (Manchester City)          FW Manchester City    1175 0.5361702
+Mohamed Salah                            FW       Liverpool    3371 0.5339662
+Matheus Cunha                            MF          Wolves    2597 0.5198306
+Chris Wood                               FW Nott'ham Forest    2959 0.5170666
+Abdallah Sima                            FW           Brest    1238 0.5088853
+Sofiane Diop                             MF            Nice    1064 0.5075188
+Serge Gnabry                             FW   Bayern Munich    1242 0.5072464
+Raphinha                                 FW       Barcelona    2839 0.5072209
+Borja Iglesias                           FW      Celta Vigo    1952 0.5071721
+Alexander Bernhardsson                   FW   Holstein Kiel    1263 0.4988124
+Esteban Lepaul                           FW          Angers    1629 0.4972376
+Georges Mikautadze                       FW            Lyon    1449 0.4968944
+Oliver Burke                             FW   Werder Bremen     908 0.4955947
+Tim Kleindienst                          FW        Gladbach    2737 0.4932408
+Hugo Ekitike                             FW  Eint Frankfurt    2563 0.4916114
+Giacomo Raspadori                        FW          Napoli    1103 0.4895739
+Luis Díaz                                FW       Liverpool    2399 0.4877032
+Jørgen Strand Larsen                     FW          Wolves    2587 0.4870506
+Ollie Watkins                            FW     Aston Villa    2598 0.4849885
+Alassane Pléa                            MF        Gladbach    1902 0.4731861
+Beto                                     FW         Everton    1534 0.4693611
+Deniz Undav                              FW       Stuttgart    1726 0.4692932
+Ludovic Ajorque                          FW           Brest    2495 0.4689379
+Julián Álvarez                           FW Atlético Madrid    2509 0.4663212
+Phil Harres                              FW   Holstein Kiel    1544 0.4663212
+Cody Gakpo                               FW       Liverpool    1935 0.4651163
+Harry Wilson                             FW          Fulham    1162 0.4647160
+Michael Olise                            FW   Bayern Munich    2334 0.4627249
+
+--- xAG90 : valeurs au-delà des moustaches ---
+                                  PosteSimple            Club Minutes     xAG90
+Rayan Cherki                               FW            Lyon    2041 0.4894659
+Khvicha Kvaratskhelia (Paris S-G)          FW       Paris S-G     916 0.4814410
+Michael Olise                              FW   Bayern Munich    2334 0.4627249
+Lamine Yamal                               FW       Barcelona    2856 0.4380252
+Ousmane Dembélé                            FW       Paris S-G    1730 0.4265896
+Kevin De Bruyne                            MF Manchester City    1702 0.4230317
+Bradley Barcola                            FW       Paris S-G    2181 0.4167813
+Alex Baena                                 MF      Villarreal    2595 0.4057803
+Désiré Doué                                FW       Paris S-G    1730 0.4057803
+Raphinha                                   FW       Barcelona    2839 0.4026066
+Bukayo Saka                                FW         Arsenal    1729 0.3956044
+Omar Marmoush (Eint Frankfurt)             FW  Eint Frankfurt    1448 0.3853591
+Mohamed Salah                              FW       Liverpool    3371 0.3791160
+Karim Adeyemi                              FW        Dortmund    1433 0.3768318
+Serge Gnabry                               FW   Bayern Munich    1242 0.3695652
+Sávio                                      FW Manchester City    1766 0.3516421
+Son Heung-min                              FW       Tottenham    2110 0.3497630
+Luka Modrić                                MF     Real Madrid    1827 0.3448276
+Dwight McNeil                              MF         Everton    1371 0.3413567
+Jacob Murphy                               FW   Newcastle Utd    2360 0.3394068
+Julian Brandt                              MF        Dortmund    2303 0.3321754
+Franck Honorat                             FW        Gladbach    1439 0.3314802
+Mika Biereth                               FW          Monaco    1228 0.3298046
+David Raum                                 DF      RB Leipzig    1783 0.3280987
+Angelo Fulgini                             MF            Lens    1045 0.3272727
+Rafael Leão                                FW           Milan    2323 0.3254412
+Arda Güler                                 MF     Real Madrid    1250 0.3240000
+Vinicius Júnior                            FW     Real Madrid    2253 0.3195739
+Paulo Dybala                               FW            Roma    1417 0.3175723
+Marvin Ducksch                             FW   Werder Bremen    2418 0.3163772
+
+--- PrgP90 : valeurs au-delà des moustaches ---
+                        PosteSimple            Club Minutes    PrgP90
+Joshua Kimmich                   MF   Bayern Munich    2847 11.443625
+Pedri                            MF       Barcelona    2879 11.253908
+Dani Ceballos                    MF     Real Madrid    1215 11.111111
+Luka Modrić                      MF     Real Madrid    1827 10.246305
+Florian Tardieu                  MF   Saint-Étienne    1252  9.992013
+Martin Ødegaard                  MF         Arsenal    2325  9.987097
+Granit Xhaka                     MF      Leverkusen    2888  9.909972
+Vitinha (Paris S-G)              MF       Paris S-G    2042  9.872674
+Rodrigo De Paul                  MF Atlético Madrid    2106  9.871795
+Bruno Fernandes                  MF  Manchester Utd    3018  9.691849
+Fabián Ruiz Peña                 MF       Paris S-G    1923  9.594384
+Angelo Stiller                   MF       Stuttgart    2741  9.489238
+Frenkie de Jong                  MF       Barcelona    1143  9.448819
+Iñigo Martínez                   DF       Barcelona    2490  9.397590
+Manuel Locatelli                 MF        Juventus    2822  9.376329
+Thiago Almada                    MF            Lyon     951  9.179811
+Rayan Cherki                     FW            Lyon    2041  9.083782
+Pierre Højbjerg                  MF       Marseille    2664  8.885135
+Romano Schmid                    MF   Werder Bremen    2834  8.860268
+Nico Schlotterbeck               DF        Dortmund    1982  8.854692
+Isco                             MF           Betis    1547  8.842922
+Trent Alexander-Arnold           DF       Liverpool    2365  8.828753
+Daley Blind                      DF          Girona    2780  8.805755
+Aleksandr Golovin                MF          Monaco    1153  8.742411
+Mattéo Guendouzi                 MF           Lazio    3270  8.697248
+Leon Goretzka                    MF   Bayern Munich    1325  8.626415
+Nicolò Barella                   MF           Inter    2456  8.611564
+Iñigo Ruiz de Galarreta          MF   Athletic Club    1477  8.348003
+Kevin De Bruyne                  MF Manchester City    1702  8.301998
+Hakan Çalhanoğlu                 MF           Inter    1879  8.286323
+James Maddison                   MF       Tottenham    1809  8.159204
+Giovani Lo Celso                 MF           Betis    1457  8.153741
+Kieran Trippier                  DF   Newcastle Utd    1309  8.044309
+Achraf Hakimi                    DF       Paris S-G    2066  7.971926
+Aleksandar Pavlovic              MF   Bayern Munich    1451  7.939352
+Marquinhos                       DF       Paris S-G    1725  7.878261
+
+--- Tacles90 : valeurs au-delà des moustaches ---
+                      PosteSimple            Club Minutes Tacles90
+Mats Wieffer                   DF        Brighton    1015 5.142857
+Casemiro                       MF  Manchester Utd    1494 5.000000
+Lars Ritzka                    DF       St. Pauli     922 4.783080
+Paul Joly                      DF         Auxerre    1009 4.370664
+Louis Mouton                   MF   Saint-Étienne    1045 4.220096
+Soungoutou Magassa             MF          Monaco    1025 4.126829
+Nicolás Domínguez              MF Nott'ham Forest    1963 3.942944
+Ayyoub Bouaddi                 MF           Lille    1151 3.909644
+Idrissa Gana Gueye             MF         Everton    3063 3.907933
+Manuel Ugarte Ribeiro          MF  Manchester Utd    1785 3.882353
+Tyler Adams                    MF     Bournemouth    1965 3.801527
+Hamza Rafia                    MF           Lecce    1058 3.742911
+Jon Aramburu                   DF   Real Sociedad    2460 3.731707
+Noussair Mazraoui              DF  Manchester Utd    2838 3.646934
+
+--- DuelsAer90 : valeurs au-delà des moustaches ---
+                                PosteSimple            Club Minutes DuelsAer90
+Milan Đurić (Monza)                      FW           Monza    1270   9.354331
+Paul Onuachu                             FW     Southampton    1050   7.971429
+Toni Martínez                            FW          Alavés    1012   7.025692
+Philipp Hofmann                          FW          Bochum    2277   6.482213
+Rodrigo Muniz                            FW          Fulham     964   6.255187
+Bertuğ Yıldırım                          FW          Getafe    1083   6.066482
+Vedat Muriqi                             FW        Mallorca    2058   5.903790
+Leo Skiri Østigård (Hoffenheim)          DF      Hoffenheim     927   5.825243
+Beto                                     FW         Everton    1534   5.808344
+Juanmi Latasa                            FW      Valladolid    1398   5.793991
+Cesare Casadei                           MF          Torino    1017   5.663717
+Alexander Sørloth                        FW Atlético Madrid    1566   5.632184
+Jon Martin                               DF   Real Sociedad     904   5.276549
+Theo Bair                                FW         Auxerre     939   5.271565
+Stefan Bell                              DF        Mainz 05    1436   5.201950
+Daniel Mosquera                          FW   Hellas Verona    1375   5.170909
+Morten Thorsby                           MF           Genoa    1898   5.073762
+Andrej Ilic                              FW    Union Berlin     937   4.994664
+Tim Kleindienst                          FW        Gladbach    2737   4.899525
+Lucas Torró                              MF         Osasuna    2957   4.839364
+Ludovic Ajorque                          FW           Brest    2495   4.797595
+Dominic Calvert-Lewin                    FW         Everton    1609   4.754506
+Ivan Ordets                              DF          Bochum    1861   4.594304
+Bernardo                                 DF          Bochum    1782   4.545455
+Jonas Wind                               FW       Wolfsburg    1966   4.486267
+Jordan Pefok (Union Berlin)              FW    Union Berlin     908   4.361233
+Oliver McBurnie                          FW      Las Palmas    1837   4.262384
+Willi Orban                              DF      RB Leipzig    2222   4.212421
+Phillip Tietz                            FW        Augsburg    1686   4.163701
+Ante Budimir                             FW         Osasuna    2952   4.146341
+Moritz Jenz                              DF        Mainz 05    1600   4.106250
+Mostafa Mohamed                          FW          Nantes    1252   4.097444
+Diego Coppola                            DF   Hellas Verona    2927   4.089511
+Alejo Véliz                              FW        Espanyol    1127   4.072760
+Nicolás Valentini                        DF   Hellas Verona    1129   3.985828
+Issa Soumaré                             FW        Le Havre    1902   3.974763
+Oliver Burke                             FW   Werder Bremen     908   3.964758
+Dan Burn                                 DF   Newcastle Utd    3330   3.945946
+Kiké                                     FW          Alavés    2542   3.894571
+Lucas Höler                              FW        Freiburg    1867   3.856454
+Thierno Barry                            FW      Villarreal    2323   3.835557
+Kialonda                                 DF           Lecce    2144   3.777985
+Serhou Guirassy                          FW        Dortmund    2598   3.775982
+
+--- PassesPct : valeurs au-delà des moustaches ---
+                      PosteSimple          Club Minutes PassesPct
+Milan Đurić (Monza)            FW         Monza    1270      49.2
+Orri Steinn Óskarsson          FW Real Sociedad     944      52.8
+Dailon Livramento              FW Hellas Verona     940      53.9
+Bertuğ Yıldırım                FW        Getafe    1083      54.3
+Ante Budimir                   FW       Osasuna    2952      56.1
