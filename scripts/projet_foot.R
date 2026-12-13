@@ -8,7 +8,7 @@
 # MODE D'EMPLOI
 # 1. Version de R : écrit et testé avec R 4.6.1 (FactoMineR 2.18).
 # 2. Installer FactoMineR une seule fois : install.packages("FactoMineR")
-# 3. Placer players_data_light-2024_2025.csv dans donnees/ (voir README),
+# 3. Les données sont dans donnees/players_data_light-2024_2025.csv ;
 #    puis prendre la racine du dépôt (le dossier qui contient donnees/ et
 #    scripts/) comme répertoire de travail : setwd("chemin/vers/le/depot").
 # 4. Lancer le script depuis cette racine, dans la console :

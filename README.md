@@ -29,15 +29,12 @@ Projet du module Data Exploration (ING1 Génie Mathématique, CY Tech), mené à
 
 ## Données
 
-Les données proviennent d'un jeu de données publié sur Kaggle : les statistiques individuelles des joueurs des cinq grands championnats (Premier League, Liga, Serie A, Bundesliga, Ligue 1) pour la saison 2024-2025. Nous ne savons pas si leurs conditions de réutilisation permettent de les redistribuer, et le fichier **n'est donc pas inclus dans ce dépôt**. Pour relancer l'analyse, téléchargez `players_data_light-2024_2025.csv` depuis Kaggle et placez-le dans `donnees/` (voir [donnees/LISEZMOI.md](donnees/LISEZMOI.md)).
-
-Sans ce fichier, tout reste lisible : les sorties chiffrées sont dans `resultats/`, les graphiques dans `figures/` et le rapport dans `rapport/`.
+Les données viennent d'un jeu de données Kaggle : les statistiques des joueurs des cinq grands championnats (Premier League, Liga, Serie A, Bundesliga, Ligue 1) sur la saison 2024-2025. Le fichier utilisé, `donnees/players_data_light-2024_2025.csv`, compte 2 854 lignes et 165 colonnes.
 
 ## Reproduire les résultats
 
 1. Installer **R** (testé avec R 4.6.1) et **FactoMineR** (version 2.18) : `install.packages("FactoMineR")`.
-2. Placer le fichier de données dans `donnees/`.
-3. Depuis la racine du dépôt : `Rscript scripts/projet_foot.R`, ou `source("scripts/projet_foot.R")` dans R. Il faut environ 15 secondes.
+2. Depuis la racine du dépôt : `Rscript scripts/projet_foot.R`, ou `source("scripts/projet_foot.R")` dans R. Il faut environ 15 secondes.
 
 Le script unique `scripts/projet_foot.R` enchaîne les six parties de l'analyse. Il n'utilise que R de base et FactoMineR, et fixe une graine aléatoire avant chaque k-means. Il écrit ses chiffres dans 10 fichiers texte de `resultats/` et ses 23 graphiques en PDF dans `figures/`. Le rapport ne cite aucun chiffre qui n'en vienne. Pour recompiler le rapport, lancer `pdflatex rapport.tex` deux fois dans `rapport/`.
 
@@ -46,7 +43,7 @@ Le script unique `scripts/projet_foot.R` enchaîne les six parties de l'analyse.
 ```
 ├── README.md, LICENSE
 ├── scripts/       projet_foot.R (script unique, de la préparation au clustering)
-├── donnees/       LISEZMOI.md (le fichier CSV est à télécharger)
+├── donnees/       players_data_light-2024_2025.csv
 ├── resultats/     sorties texte de chaque partie
 ├── figures/       graphiques (PDF), figure du README (PNG)
 ├── rapport/       rapport.tex et rapport.pdf
@@ -65,9 +62,9 @@ Le script unique `scripts/projet_foot.R` enchaîne les six parties de l'analyse.
 
 Semy El Karra, Yani Ouazza, Mathieu Pigeon et Rayane Djouadi, ING1 Génie Mathématique, CY Tech, module Data Exploration (décembre 2026).
 
-**Outils** : R (FactoMineR), LaTeX, Git, Claude Code.
+**Outils** : R (FactoMineR), LaTeX, Git.
 
-Code sous licence MIT (voir [LICENSE](LICENSE)). Les données ne sont pas redistribuées.
+Code sous licence MIT (voir [LICENSE](LICENSE)).
 
 ---
 
@@ -75,7 +72,7 @@ Code sous licence MIT (voir [LICENSE](LICENSE)). Les données ne sont pas redist
 
 **Question.** Using per-90-minute statistics for the 1,450 outfield players who played at least 900 minutes in Europe's top five leagues in 2024-2025, can we identify playing profiles, and how closely do they match the official position (defender, midfielder, forward)?
 
-**Data and method.** The source is a Kaggle dataset of player statistics (2,854 player-club rows), which is not redistributed here. We ran a PCA on 12 standardised variables covering attacking, chance creation and defending, then hierarchical clustering (Ward) followed by k-means. The number of clusters came from the dendrogram and the R² curve, never from the number of positions. The whole analysis uses base R and FactoMineR and follows the methods of our Data Exploration course.
+**Data and method.** The source is a Kaggle dataset of player statistics (2,854 player-club rows), included in `donnees/`. We ran a PCA on 12 standardised variables covering attacking, chance creation and defending, then hierarchical clustering (Ward) followed by k-means. The number of clusters came from the dendrogram and the R² curve, never from the number of positions. The whole analysis uses base R and FactoMineR and follows the methods of our Data Exploration course.
 
 **Findings.**
 - Four profiles emerge: box defenders, builders, centre-forwards and creators. 71.0% of players fall in the cluster dominated by their own position, against 42.6% if everyone were put in the most common position.

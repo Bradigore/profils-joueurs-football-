@@ -1,6 +1,3 @@
-# Données : non redistribuées (voir donnees/LISEZMOI.md)
-donnees/*.csv
-
 # Configuration locale de Claude Code : jamais sur GitHub
 .claude/
 
