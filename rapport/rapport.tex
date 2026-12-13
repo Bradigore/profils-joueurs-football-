@@ -1,0 +1,1023 @@
+\documentclass[11pt,a4paper]{article}
+
+% ------------------------------------------------------------------ Paquets
+% Seuls des paquets installés sur le poste (vérifiés avec kpsewhich) :
+% microtype et titlesec sont absents, les titres sont donc réglés à la main.
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{lmodern}                      % maths en Latin Modern
+\renewcommand{\rmdefault}{upl}            % texte : URW Palladio
+\renewcommand{\sfdefault}{uhv}            % titres : URW Helvetica
+\usepackage[margin=2.5cm,headheight=22pt]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{amsmath}
+\usepackage{amssymb}                     % \checkmark du glossaire
+\usepackage{xcolor}
+\usepackage[skins,breakable]{tcolorbox}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+\graphicspath{{../figures/}}
+
+% Flottants : autoriser plus de figures par page pour éviter les blancs
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.1}
+\renewcommand{\floatpagefraction}{0.8}
+
+% ------------------------------------------------------------------ Couleurs
+\definecolor{titre}{RGB}{31,58,96}        % bleu nuit
+\definecolor{fond}{RGB}{238,242,248}      % bleu très pâle
+\definecolor{gristexte}{RGB}{90,90,90}
+
+% ------------------------------------------------------------------ Titres
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{\z@}%
+  {-3ex \@plus -1ex \@minus -.2ex}{1.5ex \@plus .2ex}%
+  {\normalfont\Large\sffamily\bfseries\color{titre}}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{\z@}%
+  {-2.5ex \@plus -1ex \@minus -.2ex}{1ex \@plus .2ex}%
+  {\normalfont\large\sffamily\bfseries\color{titre}}}
+\renewcommand{\paragraph}{\@startsection{paragraph}{4}{\z@}%
+  {1.5ex \@plus .5ex \@minus .2ex}{-1em}%
+  {\normalfont\normalsize\sffamily\bfseries\color{titre}}}
+\makeatother
+
+% ------------------------------------------------------------------ Légendes
+\captionsetup{font=small, labelfont={sf,bf,color=titre}, labelsep=period,
+  margin=0.5cm}
+
+% ------------------------------------------------------------------ En-tête et pied
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{gristexte}Profils de joueurs de football}
+\fancyhead[R]{\small\sffamily\color{gristexte}ING1 Génie Mathématique -- CY Tech}
+\fancyfoot[C]{\small\sffamily\color{gristexte}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{gristexte!50}\leaders\hrule height \headrulewidth\hfill}}
+
+% ------------------------------------------------------------------ Encadré « résultat clé »
+\newtcolorbox{resultat}{enhanced, breakable, colback=fond, colframe=titre,
+  boxrule=0pt, leftrule=3pt, arc=0pt, left=8pt, right=8pt, top=4pt, bottom=4pt,
+  fonttitle=\sffamily\bfseries\small, coltitle=titre, colbacktitle=fond,
+  title={Résultat clé}, attach title to upper={\quad}}
+
+\usepackage{listings}                    % annexe : extraits des scripts R
+\lstset{language=R, basicstyle=\scriptsize\ttfamily, columns=fullflexible,
+  keepspaces=true, breaklines=true, breakatwhitespace=true,
+  postbreak=\mbox{\textcolor{gristexte}{$\hookrightarrow$}\space},
+  commentstyle=\color{gristexte}\itshape, keywordstyle=\color{titre}\bfseries,
+  stringstyle=\color{titre!70!black}, showstringspaces=false,
+  frame=leftline, framerule=1.5pt, rulecolor=\color{titre!40},
+  numbers=left, numberstyle=\tiny\color{gristexte}, numbersep=6pt,
+  xleftmargin=16pt, framexleftmargin=2pt, aboveskip=4pt, belowskip=6pt,
+  otherkeywords={<-}, deletekeywords={c,t,q,table,data,names,matrix,which,dim},
+  literate={é}{{\'e}}1 {è}{{\`e}}1 {ê}{{\^e}}1 {à}{{\`a}}1 {â}{{\^a}}1
+    {ç}{{\c c}}1 {î}{{\^i}}1 {ô}{{\^o}}1 {û}{{\^u}}1 {ù}{{\`u}}1
+    {É}{{\'E}}1 {È}{{\`E}}1 {À}{{\`A}}1 {Â}{{\^A}}1 {Ç}{{\c C}}1 {Î}{{\^I}}1
+    {«}{{\guillemotleft}}1 {»}{{\guillemotright}}1}
+% Extrait du script : titre, puis chaque plage « a-b » (ou ligne seule « a »)
+% lue dans le script avec ses vrais numéros de ligne (firstnumber).
+% linerange ne convient pas : il renumérote les lignes à partir de 1.
+\makeatletter
+\newcommand{\morceau}[3]{\lstinputlisting[firstline=#2, lastline=#3,
+  firstnumber=#2, aboveskip=0pt, belowskip=1pt]{../scripts/#1}}
+\def\extrait@plage#1-#2-#3\relax{\morceau{\extrait@fichier}{#1}{#2}}
+\newcommand{\extrait}[3]{\par\smallskip\noindent{\sffamily\small\bfseries\color{titre}\detokenize{#1}}
+  {\small\color{gristexte}~-- #2}\par\smallskip
+  \def\extrait@fichier{#1}%
+  \@for\extrait@x:=#3\do{\expandafter\extrait@plage\extrait@x-\extrait@x-\relax}%
+  \vspace{4pt}}
+\makeatother
+\hypersetup{colorlinks=true, linkcolor=titre, urlcolor=titre}
+
+\begin{document}
+
+% ---------------------------------------------------------------- Bloc titre
+\thispagestyle{empty}
+\begin{center}
+  {\sffamily\LARGE\bfseries\color{titre} Profils de joueurs de football :\\[2pt]
+   analyse exploratoire de la saison 2024-2025}\\[10pt]
+  {\large Projet Data Exploration -- ING1 Génie Mathématique, CY Tech}\\[4pt]
+  Semy El Karra, Yani Ouazza, Mathieu Pigeon, Rayane Djouadi\\[2pt]
+  Décembre 2026
+\end{center}
+{\color{titre}\rule{\textwidth}{0.8pt}}
+\vspace{2pt}
+
+
+% ======================================================================
+\section{Introduction et description des données}
+\label{sec:donnees}
+
+Regroupés d'après leurs seules statistiques de jeu, 71~\% des joueurs de
+champ se retrouvent avec ceux de leur poste officiel. C'est bien plus que
+les 42,6~\% qu'on obtiendrait en les rangeant tous dans le poste le plus
+fréquent, mais près de trois joueurs sur dix sont classés ailleurs, en
+majorité des latéraux et des milieux. Nous y arrivons en suivant la
+démarche du cours, de l'analyse univariée à l'ACP puis à la
+classification non supervisée.
+
+\paragraph{Problématique.}
+À partir des statistiques par 90 minutes des 1\,450 joueurs de champ ayant
+joué au moins 900 minutes dans les cinq grands championnats européens en
+2024-2025, peut-on identifier des profils de jeu, et dans quelle mesure ces
+profils recoupent-ils le poste officiel (défenseur, milieu, attaquant) ?
+
+\paragraph{Variables.}
+Le tableau~\ref{tab:glossaire} explique chaque variable à qui ne suit pas
+le football. Le suffixe 90 de leur nom court signifie «~par 90 minutes~»,
+la durée d'un match complet. La colonne ACP coche les 12 variables
+\emph{actives}, les seules qui servent à calculer les axes de l'ACP
+(partie~\ref{sec:acp}) ; les autres décrivent les joueurs sans entrer dans
+ce calcul.
+
+\begin{table}[htbp]
+  \centering
+  \small
+  \caption{Glossaire des variables. Sauf pour les minutes et le taux de
+  passes réussies, l'unité s'entend par 90 minutes. ACP~: variable active
+  de l'ACP globale ($\checkmark$). La figure~\ref{fig:eta2} utilise aussi les tirs,
+  les passes clés (passe juste avant un tir), les passes décisives, les
+  ballons touchés, les touches dans la surface adverse, les contres (tir ou
+  passe bloqués) et les récupérations (ballons libres ramassés).}
+  \label{tab:glossaire}
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}Xllc@{}}
+    \toprule
+    Code & Signification & Unité & Exemple & ACP \\
+    \midrule
+    \texttt{GK}, \texttt{DF}, \texttt{MF}, \texttt{FW} & poste : gardien,
+      défenseur, milieu, attaquant & -- & «~FW,MF~» : double poste & \\
+    \texttt{Minutes} & temps de jeu de la saison & min & 900 min = 10 matchs & \\
+    \texttt{ButsHP90} & buts hors penalty & buts & 0,13 en moyenne & \\
+    \texttt{npxG90} & buts attendus : chances de marquer de ses tirs
+      & buts & frappe de près, frappe de loin & $\checkmark$ \\
+    \texttt{xAG90} & passes décisives attendues : buts attendus des tirs nés
+      de sa passe & buts & même si le tir échoue & $\checkmark$ \\
+    \texttt{PrgP90} & passes progressives, vers le but adverse & passes
+      & passe en profondeur & $\checkmark$ \\
+    \texttt{PrgC90} & conduites progressives, balle au pied & courses
+      & latéral qui remonte son couloir & $\checkmark$ \\
+    \texttt{PrgR90} & réceptions progressives (passes reçues haut)
+      & passes & attaquant lancé en profondeur & $\checkmark$ \\
+    \texttt{Dribbles90} & dribbles réussis & dribbles & ailier qui
+      déborde & $\checkmark$ \\
+    \texttt{Passes90} & passes tentées & passes & volume de jeu & $\checkmark$ \\
+    \texttt{PassesPct} & part des passes réussies & \% & 79,5~\% en
+      moyenne & $\checkmark$ \\
+    \texttt{Tacles90} & tacles : ballon pris dans les pieds adverses
+      & tacles & glissade au sol & $\checkmark$ \\
+    \texttt{Inter90} & interceptions : passes adverses coupées
+      & ballons & milieu qui lit la passe & $\checkmark$ \\
+    \texttt{Degag90} & dégagements : ballon éloigné de son but
+      & ballons & renvoi d'un centre & $\checkmark$ \\
+    \texttt{DuelsAer90} & duels aériens gagnés & duels & jeu de tête & $\checkmark$ \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\paragraph{Source et individus.}
+Les données viennent d'un jeu de données publié sur Kaggle, qui détaille
+les statistiques des joueurs des grands championnats : 2\,854 lignes pour la
+Serie A, la Liga, la Premier League, la Ligue 1 et la Bundesliga. Un
+\emph{individu} est le passage d'un joueur dans un club. Les 2\,854 lignes
+ne sont donc pas 2\,854 joueurs différents, puisqu'un joueur transféré en
+cours de saison apparaît une fois par club.
+
+\noindent
+\begin{minipage}[c]{0.47\textwidth}
+\paragraph{Postes.}
+Le fichier donne à chaque joueur un poste officiel, mais ce code ne dit pas où
+il se place sur la largeur du terrain (figure~\ref{fig:terrain}). Les
+défenseurs \emph{axiaux} jouent au centre, devant leur but ; les
+\emph{latéraux} occupent un côté, le \emph{couloir}, qu'ils remontent
+souvent pour attaquer. L'\emph{ailier} est un attaquant de côté,
+l'\emph{avant-centre} l'attaquant le plus avancé, au centre. La
+\emph{surface} de réparation est le rectangle tracé devant chaque but. Le
+fichier ignore ces nuances : ce sera aux statistiques de les retrouver.
+\end{minipage}\hfill
+\begin{minipage}[c]{0.5\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{terrain.pdf}
+  \captionof{figure}{Place des postes sur le terrain (l'équipe attaque
+  vers la droite).}
+  \label{fig:terrain}
+\end{minipage}
+
+\paragraph{Nettoyage.}
+Aucune ligne n'est copiée à l'identique. Les 152 noms répétés
+correspondent à 147 transferts en cours de saison, gardés parce qu'ils
+décrivent deux périodes différentes, et à 5 homonymes. Nous avons aussi
+testé des règles qui doivent toujours être vraies, comme l'absence de
+valeur négative ou des buts égaux aux buts hors penalty plus les penalties
+marqués ; aucune ligne ne les viole et rien n'est supprimé. Lorsqu'un
+joueur polyvalent reçoit deux postes («~FW,MF~»), nous retenons le premier.
+Cette troncature n'est pas neutre : 29,0~\% des joueurs de champ de
+l'échantillon ont un second poste, et même 49,6~\% des attaquants. Un
+joueur classé loin de son poste principal peut donc jouer à son second
+poste (partie~\ref{sec:clustering}).
+L'âge est découpé avec \texttt{cut()} aux quartiles $Q_1 = 22$ et
+$Q_3 = 28$ ans, et les 8 joueurs sans âge sont exclus des croisements avec
+cette classe.
+
+\paragraph{Effet du temps de jeu.}
+Les minutes jouées vont de 1 à 3\,420, et 354 individus n'ont pas joué
+l'équivalent d'un match complet. Un total de saison mesure alors surtout
+le temps passé sur le terrain. Nous divisons chaque statistique de
+comptage par $\text{Minutes}/90$, ce qui la ramène à un match complet. Ces
+taux s'affolent pour les petits temps de jeu, puisqu'un but en 10 minutes
+donnerait 9 buts en 90 minutes. Nous avons retenu un seuil de 900 minutes,
+soit 10 matchs complets, et gardé celui de 1\,350 minutes pour vérifier que
+les classes n'en dépendent pas. Le seuil écarte 45,0~\% des 2\,854
+individus et en garde 1\,570. Une fois retirés les 120 gardiens, dont le
+rôle n'a rien de comparable, l'échantillon compte \textbf{1\,450 joueurs de
+champ} : 617 défenseurs, 490 milieux et 343 attaquants.
+
+% ======================================================================
+\section{Analyse univariée}
+\label{sec:univariee}
+
+Avant de chercher des profils, nous examinons chaque variable seule, pour
+distinguer les erreurs des joueurs hors norme et voir si les valeurs
+extrêmes dépendent du poste.
+
+\begin{resultat}
+Les valeurs extrêmes sont des performances réelles, non des erreurs, et
+elles tiennent beaucoup au poste. Ainsi 89,6~\% des buteurs atypiques sont
+des attaquants, qui ne forment que 23,7~\% de l'échantillon.
+\end{resultat}
+
+\subsection{Variables quantitatives}
+
+Les minutes jouées ont une distribution asymétrique
+(figure~\ref{fig:minutes}). Leur moyenne (1\,211,5) dépasse la médiane
+(1\,052,5). Les buts de la saison montrent la même asymétrie : plus de la
+moitié des individus (52,4~\%) n'en ont marqué aucun.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.7\textwidth]{univ_minutes.pdf}
+  \caption{Minutes jouées (2\,854 individus). Le trait orange marque le
+  seuil de 900 minutes.}
+  \label{fig:minutes}
+\end{figure}
+
+Sur les 1\,450 joueurs de l'échantillon, nous décrivons six variables par
+90 minutes, une par dimension du jeu (tableau~\ref{tab:univ}). Un écart
+entre moyenne et médiane signale une asymétrie, puisque seule la moyenne
+réagit aux valeurs extrêmes. Les buts, les passes décisives attendues et
+les duels aériens penchent nettement à droite. Un quart des joueurs au
+moins n'a marqué aucun but hors penalty ($Q_1 = 0$), et une minorité de
+buteurs porte la moyenne à 0,13 but par 90 minutes quand la médiane reste à
+0,07. Les passes progressives et les tacles, gestes que font tous les
+joueurs de champ, sont presque symétriques. Le taux de passes réussies
+penche à gauche (moyenne 79,5~\%, médiane 80,2~\%).
+
+\begin{table}[htbp]
+  \centering
+  \small
+  \caption{Résumés numériques des six variables par 90 minutes
+  (1\,450 joueurs de champ). $D_1$ et $D_9$ sont les premier et neuvième
+  déciles.}
+  \label{tab:univ}
+  \begin{tabular}{@{}lrrrrrrr@{}}
+    \toprule
+    Variable (unité) & Moyenne & Médiane & Écart-type & $D_1$ & $Q_1$ & $Q_3$ & $D_9$ \\
+    \midrule
+    Buts hors penalty (/ 90 min)          & 0,13 & 0,07 & 0,16 & 0,00 & 0,00 & 0,18 & 0,34 \\
+    Passes déc.\ attendues (/ 90 min)     & 0,10 & 0,08 & 0,08 & 0,01 & 0,03 & 0,15 & 0,21 \\
+    Passes progressives (/ 90 min)        & 3,69 & 3,42 & 1,73 & 1,74 & 2,46 & 4,59 & 5,97 \\
+    Tacles (/ 90 min)                     & 1,65 & 1,58 & 0,74 & 0,73 & 1,14 & 2,11 & 2,61 \\
+    Duels aériens gagnés (/ 90 min)       & 1,33 & 1,04 & 1,06 & 0,31 & 0,57 & 1,84 & 2,65 \\
+    Passes réussies (\%)                  & 79,50 & 80,20 & 8,01 & 68,29 & 74,20 & 86,00 & 89,20 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\paragraph{Valeurs atypiques.}
+Nous appliquons la règle des moustaches du cours : une valeur est atypique
+si elle sort de $[m\,;M]$, avec $m = Q_1 - 1{,}5\,(Q_3-Q_1)$ et
+$M = Q_3 + 1{,}5\,(Q_3-Q_1)$. Chaque variable en compte, entre 0,3~\% et
+4,6~\% des joueurs (figure~\ref{fig:box} et tableau~\ref{tab:atyp}), et
+presque toujours du même côté. Ce sont des joueurs qui font \emph{beaucoup
+plus} que les autres ou, pour les passes, beaucoup moins bien. Aucun test
+de cohérence n'ayant signalé d'erreur, nous gardons toutes ces valeurs.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.92\textwidth]{univ_box.pdf}
+  \caption{Boîtes de Tukey des six variables par 90 minutes (1\,450
+  joueurs). Le trait orange est la borne $M$ (ou $m$ pour les passes
+  réussies) ; les points au-delà sont les valeurs atypiques.}
+  \label{fig:box}
+\end{figure}
+
+\begin{table}[htbp]
+  \centering
+  \small
+  \caption{Valeurs atypiques (moustaches de Tukey) : nombre et répartition
+  par poste. L'échantillon compte 42,6~\% de défenseurs, 33,8~\% de milieux
+  et 23,7~\% d'attaquants.}
+  \label{tab:atyp}
+  \begin{tabular}{@{}lrrrrr@{}}
+    \toprule
+    & \multicolumn{2}{c}{Atypiques} & \multicolumn{3}{c}{Répartition (\%)} \\
+    \cmidrule(lr){2-3}\cmidrule(lr){4-6}
+    Variable & Nombre & \% des joueurs & Défenseurs & Milieux & Attaquants \\
+    \midrule
+    Buts hors penalty      & 67 & 4,6 & 0,0  & 10,4 & 89,6  \\
+    Passes déc.\ attendues & 30 & 2,1 & 3,3  & 23,3 & 73,3  \\
+    Passes progressives    & 36 & 2,5 & 19,4 & 77,8 & 2,8   \\
+    Tacles                 & 14 & 1,0 & 35,7 & 64,3 & 0,0   \\
+    Duels aériens gagnés   & 43 & 3,0 & 25,6 & 7,0  & 67,4  \\
+    Passes réussies        & 5  & 0,3 & 0,0  & 0,0  & 100,0 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\paragraph{Boîtes par poste.}
+Les atypiques d'une même variable viennent surtout d'un seul poste
+(tableau~\ref{tab:atyp}). Séparées par poste (figure~\ref{fig:boxposte}),
+les boîtes changent
+nettement de niveau. La médiane des buts hors penalty vaut 0,28 par 90 minutes
+chez les attaquants et 0,03 chez les défenseurs ; celle des passes réussies,
+83,8~\% chez les défenseurs et 71,8~\% chez les attaquants. Recalculées à
+l'intérieur de chaque poste, les moustaches ne retiennent plus que 28,4~\%
+des buteurs atypiques, car marquer beaucoup, c'est d'abord être attaquant.
+À l'inverse, 85,7~\% des tacleurs atypiques le restent, et le goût du tacle
+apparaît comme un trait individuel. Le poste explique une partie des
+écarts, et l'ACP dira si ce qui lui échappe dessine des profils.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.92\textwidth]{univ_box_poste.pdf}
+  \caption{Boîtes de Tukey des six variables par 90 minutes, par poste
+  principal (617 défenseurs, 490 milieux, 343 attaquants).}
+  \label{fig:boxposte}
+\end{figure}
+
+\subsection{Variables qualitatives}
+
+Les défenseurs sont les plus nombreux des 2\,854 individus (35,8~\%),
+devant les milieux, les attaquants et les gardiens
+(figure~\ref{fig:quali}). Le seuil de 900 minutes accentue ce
+déséquilibre, car les postes ne l'atteignent pas aussi souvent : 60,4~\% des
+défenseurs le franchissent, contre 54,4~\% des milieux et 47,6~\% des
+attaquants. Les défenseurs forment ainsi 42,6~\% de l'échantillon et
+pèseront davantage dans l'ACP et la classification. Les cinq championnats sont représentés de façon proche,
+de 17,2~\% (Bundesliga) à 22,2~\% (Serie A).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.75\textwidth]{univ_quali.pdf}
+  \caption{Effectifs par poste principal, par championnat et par classe
+  d'âge (2\,854 individus ; 2\,846 pour la classe d'âge, faute d'âge
+  connu pour 8 joueurs).}
+  \label{fig:quali}
+\end{figure}
+
+% ======================================================================
+\section{Analyses bivariées}
+\label{sec:bivariee}
+
+Deux conditions doivent être réunies avant de chercher des profils : les
+statistiques par 90 minutes ne doivent plus mesurer le temps de jeu, et
+elles ne doivent pas se réduire au poste.
+
+\begin{resultat}
+Ramenées à 90 minutes, les statistiques ne dépendent presque plus du temps
+de jeu. Le poste explique plus de la moitié de la variance des tirs et des
+dégagements ($\eta^2 > 0{,}5$), mais moins d'un quart de celle des passes
+progressives, des tacles ou des duels aériens. Des joueurs d'un même poste
+peuvent donc jouer très différemment.
+\end{resultat}
+
+\subsection{Buts en fonction des buts attendus}
+
+Cette régression vérifie qu'aucun poste ne convertit mieux ses occasions
+que les autres. Nous suivons les sept points de la méthode du cours sur les
+totaux de la saison des 1\,450 joueurs, les buts et les buts attendus
+(\texttt{xG}, penalties compris) ayant la même unité
+(figure~\ref{fig:butsxg}).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.92\textwidth]{biv_buts_xg.pdf}
+  \caption{À gauche, buts en fonction des buts attendus (\texttt{xG}) avec
+  la droite de régression ; à droite, résidus standardisés et bandes
+  $\pm 2$. En orange, les joueurs qui marquent nettement plus que prévu ; en
+  gris foncé, ceux qui marquent nettement moins.}
+  \label{fig:butsxg}
+\end{figure}
+
+Le nuage s'allonge autour d'une droite. Le coefficient de corrélation, qui
+mesure entre $-1$ et $1$ l'intensité d'une liaison linéaire, vaut
+$r = 0{,}931$. La droite de régression,
+$\widehat{\text{Buts}} = -0{,}14 + 1{,}063 \times \text{xG}$, se confond
+presque avec la diagonale $\text{Buts} = \text{xG}$ : un but attendu de
+plus rapporte en moyenne 1,06 but.
+
+Pour repérer les observations atypiques, nous calculons les \emph{résidus
+standardisés}, écarts entre buts réels et prédits divisés par leur
+écart-type. Sur la droite, 52 joueurs (3,6~\%) dépassent $+2$ et 46
+(3,2~\%) passent sous $-2$. Aucun n'est influent. Leur \emph{levier}, qui
+mesure le poids d'un point sur la position de la droite, ne dépasse pas
+0,031, très loin de la valeur 1 qui signale un point influent, et la pente
+reste presque la même sans eux (1,066 au lieu de 1,063).
+
+L'examen des résidus montre pourtant que ce repérage est biaisé. Leur
+moyenne est nulle, mais leur écart-type passe de 0,66 pour le tiers des joueurs les
+moins dangereux à 2,16 pour le tiers le plus dangereux (éventail de la
+figure~\ref{fig:butsxg}). La variance n'étant pas constante, les bandes
+$\pm 2$ désignent surtout les gros tireurs, et 62~\% des 98 atypiques sont
+des attaquants. Comme le propose le cours, nous transformons les variables,
+$\log(\text{Buts}+1)$ en fonction de $\log(\text{xG}+1)$, ce qui rend la
+dispersion à peu près constante. Ce modèle désigne 25 sur-performeurs
+(1,7~\%) et 48 sous-performeurs (3,3~\%). Les attaquants n'en forment que
+16,4~\%, moins que leur part dans l'échantillon (23,7~\%). Bien ou mal convertir ses
+occasions n'est pas l'affaire d'un poste ; la sur-représentation des
+attaquants venait de la variance non constante.
+
+Le coefficient de détermination du modèle linéaire vaut $R^2 = 0{,}867$ :
+les \texttt{xG} expliquent 86,7~\% de la variabilité des buts. En
+prévision, le modèle annonce 10,5 buts à un joueur crédité de 10
+\texttt{xG}.
+
+\subsection{Passes progressives et temps de jeu}
+
+Cette seconde régression justifie le passage par 90 minutes. Sur les
+2\,642 joueurs de champ, quel que soit leur temps de jeu, le total de
+passes progressives suit de près les minutes jouées ($r = 0{,}811$,
+$R^2 = 0{,}659$, figure~\ref{fig:prgp}). La pente, 0,043 passe par minute,
+représente environ 3,9 passes par 90 minutes. Les leviers restent
+inférieurs à 0,003, et l'éventail des résidus s'ouvre plus encore que
+pour les buts. Ramenée à 90 minutes sur les 1\,450 joueurs de l'échantillon, la
+même variable n'a presque plus de lien avec le temps de jeu
+($r = 0{,}095$). Les autres statistiques suivent le même chemin : la
+corrélation avec les minutes tombe de 0,81 à $-0{,}04$ pour les tacles et
+de 0,91 à 0,03 pour les récupérations.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.92\textwidth]{biv_prgp_minutes.pdf}
+  \caption{Passes progressives en fonction des minutes jouées : total de la
+  saison (2\,642 joueurs de champ) et valeur par 90 minutes (1\,450 joueurs
+  ayant joué au moins 900 minutes).}
+  \label{fig:prgp}
+\end{figure}
+
+\subsection{Statistiques de jeu selon le poste}
+
+Reste à mesurer ce que le poste explique, variable par variable. Le
+\emph{rapport de corrélation}
+$\eta^2 = \text{variance inter} / \text{variance totale}$ se calcule à
+partir de la table d'analyse de la variance (\texttt{anova(lm())}). La
+variance inter mesure l'écart entre les moyennes des postes ; $\eta^2$ vaut
+0 si les trois postes ont la même moyenne et 1 si tous les joueurs d'un
+poste ont la même valeur. Les milieux font en moyenne 4,65 passes
+progressives par 90 minutes, contre 2,56 pour les attaquants. Pourtant
+$\eta^2 = 0{,}208$ seulement, car les écarts restent grands à l'intérieur
+de chaque poste.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{biv_eta2.pdf}
+  \caption{Rapport de corrélation $\eta^2$ entre chaque variable par 90
+  minutes et le poste principal (1\,450 joueurs). Le trait orange marque
+  $\eta^2 = 0{,}5$.}
+  \label{fig:eta2}
+\end{figure}
+
+Parmi les 20 variables candidates à l'ACP (figure~\ref{fig:eta2}), le poste
+explique plus de la moitié de la variance de quatre d'entre elles. Ce sont
+les dégagements ($\eta^2 = 0{,}601$), les tirs (0,586), les touches dans la
+surface adverse (0,558) et les buts attendus hors penalty (0,519). Il en
+explique moins d'un quart pour les passes progressives, les tacles (0,224),
+les passes décisives attendues (0,211) et surtout les duels aériens
+(0,070), que gagnent aussi bien les défenseurs axiaux que les avant-centres.
+Comme le rappelle le cours, les valeurs atypiques gonflent la variance.
+Très asymétriques, les buts hors penalty ont ainsi un $\eta^2$ (0,424) plus
+faible que les buts attendus.
+
+\subsection{Poste et nationalité}
+
+Si certaines nationalités fournissaient surtout un poste, une partie des
+profils pourrait refléter l'origine des joueurs plutôt que leur rôle sur le
+terrain. Nous croisons donc le poste (4 modalités) avec la nationalité,
+regroupée en 6 modalités pour que le test du $\chi^2$ reste valide. Ce test
+compare le tableau de contingence au tableau attendu si les deux variables
+étaient indépendantes, à condition que tous les effectifs théoriques
+atteignent 5. Sur 2\,847 individus, la distance du $\chi^2$ vaut 38,8. Elle
+dépasse le seuil de 25,0 lu dans la table à 5~\% pour
+$(4-1)(6-1) = 15$ degrés de liberté, et le plus petit effectif théorique
+vaut 16,7.
+
+Les deux variables sont liées, mais les écarts restent petits. Les \emph{profils
+colonnes}, c'est-à-dire la répartition des postes dans chaque nationalité,
+restent proches du profil moyen. L'écart le plus net touche les gardiens,
+plus fréquents chez les Allemands (12,1~\%) et les Italiens (12,3~\%) que
+dans l'ensemble (7,4~\%). Avec plusieurs milliers d'individus, le $\chi^2$
+repère de petits écarts : il dit que les variables sont liées, pas que le
+lien est fort. Ce lien tient surtout aux gardiens, absents de l'ACP. Le
+croisement du poste avec la classe d'âge aboutit au même constat
+($\chi^2 = 91{,}5$ pour un seuil de 12,6), l'écart venant là aussi des
+gardiens, plus souvent expérimentés.
+
+% ======================================================================
+\section{Analyse en composantes principales}
+\label{sec:acp}
+
+L'ACP résume les douze statistiques actives en quelques axes. Elle montre
+si les joueurs se rangent d'eux-mêmes par poste, et ce qui leur échappe.
+
+\begin{resultat}
+Trois axes résument 72,7~\% de l'inertie : un axe «~offensif ou
+défensif~», un axe «~construction au sol ou jeu aérien~» et un axe
+«~tacles~». Le poste structure fortement le premier ($\eta^2 = 0{,}57$),
+presque pas le troisième ($\eta^2 = 0{,}01$) : une partie du style de jeu
+lui échappe.
+\end{resultat}
+
+\subsection{Choix des variables actives}
+
+Centrées-réduites, toutes les variables ont le même poids dans l'ACP, et
+deux variables presque identiques compteraient double. Parmi les 20
+candidates, nous n'avons gardé qu'une variable par paire corrélée à plus de
+0,8 en valeur absolue. Les ballons touchés suivent presque exactement les
+passes tentées ($r = 0{,}99$), les passes clés suivent les passes
+décisives attendues (0,89), et les buts hors penalty, les tirs et les
+touches dans la surface suivent les buts attendus (de 0,85 à 0,88).
+
+D'autres choix relèvent du jeu lui-même. Nous avons préféré les buts
+attendus aux buts, qui comptent beaucoup de valeurs atypiques, et écarté
+les passes décisives, qui dépendent de la finition du coéquipier. Les
+récupérations et les contres sont aussi écartés, pour ne pas surpondérer
+la défense. À l'inverse, la paire réceptions et conduites progressives,
+corrélée à 0,796, est restée, juste sous le seuil, parce qu'elle décrit
+deux gestes distincts : recevoir le ballon haut et le porter. Il reste 12
+variables actives, cochées dans la colonne ACP du
+tableau~\ref{tab:glossaire}. Les minutes, l'âge, le poste et le
+championnat sont ajoutés en variables supplémentaires, projetées sans
+participer au calcul des axes.
+
+\subsection{Nombre d'axes}
+
+L'\emph{inertie} mesure la dispersion totale du nuage de joueurs. Avec 12
+variables réduites, elle vaut 12, et chaque \emph{valeur propre} donne la
+part d'inertie portée par un axe. Les trois premiers axes en portent
+42,1~\%, 21,6~\% et 9,0~\% (figure~\ref{fig:eig}). Deux axes n'en
+garderaient que 63,7~\%, sous le repère d'environ 70~\% du cours, alors que
+trois atteignent 72,7~\%. Le diagramme présente d'ailleurs un second coude
+après le troisième axe, le quatrième n'apportant plus que 5,9~\%. Nous
+retenons trois axes, d'autant que le troisième porte une information que le
+poste n'explique pas.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.62\textwidth]{acp_eig.pdf}
+  \caption{Pourcentage d'inertie porté par chacun des 12 axes de l'ACP
+  globale. Les trois axes retenus sont en bleu foncé.}
+  \label{fig:eig}
+\end{figure}
+
+\subsection{Interprétation des axes}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.49\textwidth]{acp_var12.pdf}\hfill
+  \includegraphics[width=0.49\textwidth]{acp_var13.pdf}
+  \caption{Cercles des corrélations des axes 1-2 et 1-3. En orange, les
+  variables supplémentaires (minutes jouées et âge).}
+  \label{fig:cercle}
+\end{figure}
+
+Le cercle des corrélations (figure~\ref{fig:cercle}) place chaque variable
+selon sa corrélation avec les axes ; une flèche proche du cercle est bien
+représentée (cos² élevé). La \emph{contribution} d'une variable à un axe
+est la part de la valeur propre qu'elle explique, en moyenne
+$100/12 = 8{,}3$~\%. Le tableau~\ref{tab:axes} résume, pour chaque axe, les
+variables les plus corrélées de part et d'autre et le nom que nous lui
+donnons.
+
+\begin{table}[htbp]
+  \centering
+  \small
+  \caption{Lecture des trois axes de l'ACP globale : corrélation des
+  variables avec l'axe et, entre crochets, les plus fortes contributions.}
+  \label{tab:axes}
+  \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.6cm}
+      >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X@{}}
+    \toprule
+    Axe (inertie) & Côté positif & Côté négatif \\
+    \midrule
+    1. Jeu offensif ou défensif (42,1~\%) & réceptions progressives 0,90
+      [16,1~\%], conduites progressives 0,75, passes décisives attendues
+      0,74, dribbles 0,73, buts attendus 0,71 & dégagements $-0{,}78$,
+      interceptions $-0{,}70$, passes réussies $-0{,}63$, passes tentées
+      $-0{,}57$ \\
+    2. Construction au sol ou jeu aérien (21,6~\%) & passes progressives
+      0,80 [25,0~\%], passes tentées 0,66, tacles et passes réussies 0,46 &
+      duels aériens gagnés $-0{,}65$ [16,2~\%], buts attendus $-0{,}34$ \\
+    3. Intensité au tacle (9,0~\%) & passes tentées 0,37, passes
+      progressives 0,36 & tacles $-0{,}63$ [37,2~\%], interceptions
+      $-0{,}36$ \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+Le premier axe oppose les joueurs qui évoluent près du but adverse à ceux
+qui protègent le leur et sécurisent le ballon. Le deuxième sépare les
+joueurs qui font circuler le ballon au sol des joueurs de duel aérien,
+comme les avant-centres de grand gabarit. Le troisième distingue, à poste
+égal, ceux qui vont au contact pour récupérer le ballon. Quant aux minutes
+jouées et à l'âge, ils restent près du centre du cercle, avec une
+corrélation d'au plus 0,18 avec les trois axes, si bien que les axes
+décrivent un style de jeu et non une durée.
+
+\subsection{Individus et lien avec le poste}
+
+La projection des 1\,450 joueurs, colorés selon leur poste
+(figure~\ref{fig:indacp}), montre jusqu'où le poste organise ces axes. Les
+losanges sont les centres de gravité des postes, obtenus en déclarant le
+poste comme variable qualitative supplémentaire. Sur l'axe 1, les
+attaquants ont une coordonnée moyenne de 2,78 et les défenseurs de
+$-1{,}58$, les milieux restant au centre. Le rapport de corrélation entre
+cet axe et le poste vaut $\eta^2 = 0{,}572$. Il tombe à 0,179 sur l'axe 2,
+où les milieux occupent le haut, et à 0,012 sur l'axe 3, qui ne sépare plus
+les postes. Le championnat, lui, n'explique aucun axe ($\eta^2 \le
+0{,}025$).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.95\textwidth]{acp_ind.pdf}
+  \caption{Joueurs dans les plans 1-2 et 1-3, colorés selon le poste
+  principal. Les losanges sont les centres de gravité des trois postes.}
+  \label{fig:indacp}
+\end{figure}
+
+Les nuages se chevauchent pourtant largement. Une partie des défenseurs se
+mêle aux milieux, et certains milieux sont aussi offensifs que des
+attaquants. Le \emph{cos²} d'un joueur mesure la qualité de sa
+représentation dans un plan ; 64,3~\% des joueurs dépassent 0,5 dans le
+plan 1-2. Aucun joueur ne domine la construction des axes : la plus forte
+contribution vaut 1,12~\%, pour une moyenne de $100/1\,450 = 0{,}069$~\%,
+et déclarer ce joueur \emph{individu supplémentaire} ne change la première
+valeur propre qu'au centième (5,07 au lieu de 5,05).
+
+% ======================================================================
+\section{Classification non supervisée}
+\label{sec:clustering}
+
+La classification répond directement à la problématique. Elle regroupe les
+joueurs sans connaître leur poste, puis nous comparons les groupes obtenus
+aux postes officiels.
+
+\begin{resultat}
+Quatre profils de jeu recoupent le poste sans s'y réduire : 71,0~\% des
+joueurs sont dans la classe dominée par leur poste, contre 42,6~\% si l'on
+rangeait tout le monde avec les défenseurs. Les écarts viennent surtout des
+latéraux, classés avec les milieux, et des milieux eux-mêmes, qui se
+partagent en quatre styles que le poste officiel ne distingue pas.
+\end{resultat}
+
+\subsection{Méthode}
+
+Nous suivons le compromis du cours, sur les variables centrées-réduites et
+avec la distance euclidienne. La \emph{classification ascendante
+hiérarchique} (CAH) part des joueurs isolés et réunit à chaque étape les
+deux classes les plus proches, jusqu'à n'en former qu'une ; le
+\emph{dendrogramme} dessine cet arbre de fusions. Avec le critère de Ward,
+la hauteur d'une fusion mesure l'inertie inter-classes qu'elle fait
+perdre : une fusion haute réunit deux classes très différentes. Nous
+coupons donc l'arbre juste avant un grand saut de hauteur.
+
+Le critère $R^2 = \text{inertie inter} / \text{inertie totale}$ mesure la part de la dispersion expliquée par les classes ; nous cherchons
+le dernier saut important de sa courbe, avec le moins de classes possible.
+Le saut à 2 classes, toujours le plus grand, est trop grossier : nous
+retenons le saut net suivant, si le gain de $R^2$ y reste important, puis
+nous lançons les $k$-means avec ce nombre $k$. Leur résultat dépendant
+des centres de départ, nous les répétons 50 fois au hasard (\texttt{nstart = 50}) et \texttt{kmeans} garde
+la partition dont l'inertie intra-classe est la plus faible. Des $k$-means
+lancés depuis les centres des classes de la CAH redonnent exactement la
+même partition, pour l'analyse globale comme pour les milieux.
+
+\subsection{Analyse globale : profils et postes}
+
+Sur les 1\,450 joueurs et les 12 variables de l'ACP, la fusion qui fait
+passer de 4 à 3 classes se fait à la hauteur 51,9, contre 36,8 pour la
+précédente. Ce saut de 15,1 vaut deux fois celui observé à 3 classes
+(7,1). Le $R^2$ gagne encore 0,087 en passant à 4 classes, puis seulement
+0,045 au-delà, et nous retenons $k = 4$. Avec 3 classes, les avant-centres et les
+créateurs fusionneraient, et l'on perdrait la différence entre joueurs de
+surface et joueurs de couloir, celle-là même qui partage les attaquants. Le
+$R^2$ de la partition, 0,499, rappelle que la moitié de l'inertie reste à
+l'intérieur des classes. La CAH et
+les $k$-means classent pareil 87,4~\% des joueurs.
+
+\begin{table}[htbp]
+  \centering
+  \small\setlength{\tabcolsep}{5pt}
+  \caption{Les quatre classes de l'analyse globale : effectif, moyenne des
+  12 variables actives par 90 minutes (\% pour les passes réussies) et
+  répartition des postes (profils lignes). En gras, la valeur la plus
+  élevée de chaque ligne.}
+  \label{tab:clusglobal}
+  \begin{tabular}{@{}lrrrr@{}}
+    \toprule
+    & 1. Défenseurs & 2. Construc- & 3. Avant- & 4. Créateurs \\
+    & de surface & teurs & centres & \\
+    \midrule
+    Effectif                         & 348 & \textbf{611} & 218 & 273 \\
+    \addlinespace
+    Buts attendus                    & 0,05 & 0,07 & \textbf{0,33} & 0,21 \\
+    Passes décisives attendues       & 0,02 & 0,09 & 0,11 & \textbf{0,20} \\
+    Réceptions progressives          & 0,44 & 3,03 & 5,29 & \textbf{7,87} \\
+    Conduites progressives           & 0,63 & 1,55 & 1,43 & \textbf{3,61} \\
+    Dribbles réussis                 & 0,22 & 0,64 & 0,73 & \textbf{1,62} \\
+    \addlinespace
+    Passes tentées                   & \textbf{55,6} & 50,3 & 22,0 & 38,9 \\
+    Passes réussies (\%)             & \textbf{86,1} & 81,0 & 69,6 & 75,6 \\
+    Passes progressives              & 3,35 & \textbf{4,46} & 1,90 & 3,86 \\
+    \addlinespace
+    Tacles                           & 1,52 & \textbf{2,13} & 0,92 & 1,33 \\
+    Interceptions                    & \textbf{1,14} & 0,97 & 0,30 & 0,47 \\
+    Dégagements                      & \textbf{4,86} & 2,06 & 0,93 & 0,74 \\
+    Duels aériens gagnés             & 2,12 & 0,93 & \textbf{2,16} & 0,54 \\
+    \midrule
+    Défenseurs (\%)                  & \textbf{96,6} & 41,1 & 1,8 & 9,5 \\
+    Milieux (\%)                     & 3,4 & \textbf{58,1} & 14,7 & 33,3 \\
+    Attaquants (\%)                  & 0,0 & 0,8 & \textbf{83,5} & 57,1 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Nous avons nommé les classes d'après leurs moyennes
+(tableau~\ref{tab:clusglobal} et figure~\ref{fig:clusglobal}). Les
+\emph{défenseurs de surface} dégagent beaucoup (4,86 par 90 minutes) et gagnent
+des duels aériens. Les \emph{constructeurs}, classe mixte de défenseurs et
+de milieux, taclent le plus et font avancer le jeu par la passe (4,46
+passes progressives). Les \emph{avant-centres} ont les buts attendus les
+plus élevés (0,33) et gagnent autant de duels aériens que les défenseurs de
+surface, mais touchent peu le ballon. Les \emph{créateurs} reçoivent haut,
+conduisent et dribblent le plus, avec les meilleures passes décisives
+attendues (0,20). Les rapports de corrélation avec la classe culminent pour
+les dégagements ($\eta^2 = 0{,}718$) et les réceptions progressives
+(0,697). Ils sont forcément élevés, puisque les classes sont construites
+sur ces variables : ils décrivent les classes sans prouver qu'elles
+existent.
+
+Comme le prévoit le cours, la figure~\ref{fig:clusglobal} projette
+ensuite les classes dans le plan 1-2 de l'ACP. Ce n'est pas une seconde
+classification : les classes sont calculées sur les 12 variables, et le
+plan sert seulement à les lire avec les axes déjà nommés. Les défenseurs
+de surface se placent du côté défensif de l'axe 1 (coordonnée moyenne
+$-2{,}63$), les avant-centres (2,08) et les créateurs (3,04) du côté
+offensif. L'axe 2 sépare ensuite les avant-centres, joueurs de duel aérien
+($-2{,}40$), des créateurs. Les nuages se touchent aux frontières : les
+profils se recouvrent en partie.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.95\textwidth]{clus_global.pdf}
+  \caption{À gauche, les quatre classes dans le plan 1-2 de l'ACP ; à
+  droite, la répartition des postes dans chaque classe (profils lignes).}
+  \label{fig:clusglobal}
+\end{figure}
+
+Classes et postes sont liés. La distance du $\chi^2$ du tableau
+classes~$\times$~postes vaut 1\,295, très au-dessus du seuil de 12,6 pour
+6 degrés de liberté, et le plus petit effectif théorique (51,6) respecte la
+condition du cours. Avec 1\,450 joueurs, ce test conclut presque toujours à
+un lien, et nous en mesurons l'ampleur autrement. Au total, 71,0~\% des
+joueurs sont dans la classe dont le poste majoritaire est le leur, contre
+42,6~\% si l'on mettait tout le monde dans le poste le plus fréquent. Les
+29~\% restants, soit 421 joueurs, sont surtout des défenseurs (281) et des
+milieux (135). La troncature des postes en explique une partie : 40,4~\% de
+ces 421 joueurs ont un second poste, contre 24,4~\% des autres
+($\chi^2 = 36{,}3$ pour un seuil de 3,8 à 1 degré de liberté), et la
+proportion atteint 71,1~\% chez les milieux classés hors de leur poste.
+Les 251 joueurs hors profil restants n'ont qu'un poste, et leur écart ne
+doit rien au codage. Les profils colonnes montrent où ils vont : 40,7~\% des
+défenseurs sont classés avec les milieux dans la classe mixte des
+constructeurs, et 18,6~\% des milieux rejoignent les créateurs.
+
+\paragraph{Les défenseurs classés avec les milieux.}
+Pour savoir qui ils sont, nous refaisons la démarche sur les 617
+défenseurs, avec 11 variables de défense, de relance et de couloir. Après
+le saut à 2 classes, qui sépare latéraux et axiaux, le dendrogramme saute
+encore à 3 classes mais plus à 4 ; nous retenons $k = 3$ ($R^2 = 0{,}385$).
+Le fichier ne dit pas qui joue sur un côté, et les noms des classes du
+tableau~\ref{tab:def} viennent de leurs statistiques.
+
+\begin{table}[htbp]
+  \centering
+  \small\setlength{\tabcolsep}{4pt}
+  \caption{Les trois classes de défenseurs : moyennes par 90 minutes (\%
+  pour les passes réussies). Dernière ligne : ensemble des 617 défenseurs.}
+  \label{tab:def}
+  \begin{tabular}{@{}lrrrrrrr@{}}
+    \toprule
+    Classe & Eff. & Dégag. & Duels aér. & Passes prog. & Passes \% &
+      Récept.\ prog. & Cond.\ prog. \\
+    \midrule
+    Axiaux de surface  & 202 & 5,52 & 2,28 & 2,76 & 84,8 & 0,37 & 0,47 \\
+    Latéraux           & 227 & 2,68 & 0,86 & 3,65 & 77,3 & 4,73 & 2,14 \\
+    Axiaux relanceurs  & 188 & 3,69 & 1,64 & 4,34 & 87,2 & 1,11 & 1,02 \\
+    \midrule
+    Ensemble           & 617 & 3,92 & 1,56 & 3,57 & 82,8 & 2,20 & 1,25 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Les 251 défenseurs «~constructeurs~» sont à 78,5~\% des latéraux et à
+20,3~\% des axiaux relanceurs. Le second poste indiqué dans le fichier confirme
+cette lecture. Il est offensif (milieu ou attaquant) pour 29,1~\% des
+latéraux, contre 2,0~\% des axiaux de surface et 8,0~\% des relanceurs.
+Le $\chi^2$ de ce croisement vaut 73,7, bien au-dessus du seuil de 6,0 à 2
+degrés de liberté. Parmi les joueurs hors profil à un seul poste, celui
+qui s'éloigne le plus du centre de gravité de son poste dans l'ACP est
+Achraf Hakimi (Paris S-G), défenseur officiel classé avec les créateurs, qui reçoit 11,9 passes progressives par
+90 minutes, 5,4 fois plus que le défenseur moyen.
+
+\paragraph{Les attaquants.}
+Ils se partagent presque à égalité entre avant-centres (53,1~\%) et
+créateurs (45,5~\%). Refaite sur les 343 attaquants seuls, la démarche
+sépare des finisseurs, des pivots qui gagnent les duels aériens, des
+ailiers dribbleurs et des attaquants de soutien, ces deux dernières classes
+réunissant surtout des joueurs déclarés aussi milieux (55,3~\% et
+69,2~\%).
+
+\subsection{Zoom sur les milieux : quatre styles de jeu}
+
+Les milieux sont le poste le plus partagé entre les classes. Nous refaisons
+la démarche sur les 490 milieux, avec 10 variables qui couvrent la
+récupération (tacles, interceptions, récupérations), la construction
+(passes progressives, passes réussies), la progression (conduites
+progressives, dribbles) et la création (passes décisives attendues, buts
+attendus, réceptions progressives). Les ballons touchés, corrélés à 0,81
+avec les passes progressives, sont retirés. L'ACP de ces milieux retient 3
+axes pour 70,32~\% de l'inertie. Le premier (41,97~\%) oppose les milieux
+offensifs, qui reçoivent haut, aux récupérateurs, qui interceptent ; le
+deuxième (16,95~\%) mesure la construction par la passe progressive ; le
+troisième (11,39~\%) oppose le duel, dribbles et tacles, à la passe.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.85\textwidth]{clus_choix_milieux.pdf}
+  \caption{Choix du nombre de classes de milieux : dendrogramme de la CAH
+  (4 classes encadrées) et $R^2$ des $k$-means selon $k$.}
+  \label{fig:choixmil}
+\end{figure}
+
+Les gains de $R^2$ sont proches à 3 et à 4 classes (0,077 et 0,069), puis
+tombent à 0,034, et c'est le dendrogramme qui tranche
+(figure~\ref{fig:choixmil}). Le saut de hauteur vaut 9,5 au passage de 4 à
+3 classes, contre 2,8 seulement à 3 classes. Nous retenons $k = 4$
+($R^2 = 0{,}447$), car avec 3 classes les organisateurs fusionneraient avec
+les récupérateurs et le style qui construit le plus disparaîtrait. La CAH
+et les $k$-means concordent pour 87,1~\% des milieux.
+
+\begin{table}[htbp]
+  \centering
+  \small\setlength{\tabcolsep}{3.5pt}
+  \caption{Les quatre classes de milieux : effectif et moyennes par 90
+  minutes (\% pour les passes réussies). Dernière ligne : moyenne des 490
+  milieux. En gras, les valeurs nettement au-dessus de la moyenne.}
+  \label{tab:clusmil}
+  \begin{tabular}{@{}lrrrrrrrrr@{}}
+    \toprule
+    Classe & Eff. & Tacles & Inter. & Récup. & Passes pr. & Passes \% &
+      Cond.\ pr. & \texttt{xAG} & Récept.\ pr. \\
+    \midrule
+    1. Organisateurs     & 92  & 1,93 & 0,74 & \textbf{5,49} & \textbf{6,90} & \textbf{85,2} & 1,89 & 0,15 & 2,88 \\
+    2. Milieux offensifs & 86  & 1,35 & 0,49 & 4,05 & 4,41 & 75,5 & \textbf{3,17} & \textbf{0,20} & \textbf{7,35} \\
+    3. Récupérateurs     & 199 & \textbf{2,41} & \textbf{1,20} & 5,12 & 4,32 & 83,5 & 1,01 & 0,06 & 1,52 \\
+    4. Relayeurs         & 113 & 1,62 & 0,66 & 3,93 & 3,57 & 76,7 & 1,48 & 0,11 & 3,68 \\
+    \midrule
+    Ensemble             & 490 & 1,95 & 0,86 & 4,73 & 4,65 & 80,8 & 1,66 & 0,11 & 3,30 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.85\textwidth]{clus_milieux_profil.pdf}
+  \caption{Profil des quatre classes de milieux : moyenne de chaque
+  variable dans la classe, exprimée en écarts-types par rapport à
+  l'ensemble des milieux (0 = milieu moyen).}
+  \label{fig:profilmil}
+\end{figure}
+
+Les quatre styles se lisent dans le tableau~\ref{tab:clusmil} et la
+figure~\ref{fig:profilmil}. Les \emph{organisateurs} (18,8~\% des
+milieux) font le plus de passes progressives, 1,24 écart-type au-dessus de
+la moyenne, avec un taux de réussite élevé et beaucoup de récupérations :
+ils dirigent le jeu depuis l'arrière. Les \emph{milieux offensifs}
+(17,6~\%) reçoivent haut, portent le ballon et dribblent, mais défendent
+peu. Les plus nombreux, les \emph{récupérateurs} (40,6~\%), taclent et
+interceptent le plus et jouent simple. Restent les \emph{relayeurs}
+(23,1~\%), sous la moyenne presque partout, avec une légère présence
+offensive. Ils touchent le moins le ballon (46,8 ballons par 90 minutes, contre
+73,8 pour les organisateurs) ; ce sont des milieux de liaison, discrets
+dans les statistiques. Les réceptions progressives ($\eta^2 = 0{,}735$) et
+les conduites progressives (0,577) séparent le mieux ces styles. Ni le
+temps de jeu ($\eta^2 = 0{,}017$) ni l'âge (0,031) n'y jouent de rôle.
+
+\paragraph{Poste secondaire et championnat.}
+Le second poste indiqué dans le fichier ne suffit pas à retrouver ces styles. Des
+118 milieux déclarés aussi attaquants («~MF,FW~»), 52,5~\% sont des
+milieux offensifs, mais 33,1~\% sont des relayeurs. Quant aux milieux sans
+second poste, 52,8~\% d'entre eux sont des récupérateurs. Le tableau
+classes~$\times$~second poste donne $\chi^2 = 175{,}3$ pour un seuil de
+12,6, avec un plus petit effectif théorique de 8,4. Le championnat
+compte aussi ($\chi^2 = 33{,}2$ pour un seuil de 21,0). Les relayeurs
+forment 36,5~\% des milieux de Serie A, mais 8,0~\% de ceux de Ligue 1, et
+cette classe pourrait décrire le jeu des équipes autant que celui des
+joueurs. Une explication tactique, que nos données ne permettent pas de
+tester, irait dans ce sens. Les systèmes à trois défenseurs, réputés plus
+répandus en Serie A, confient le couloir à des \emph{pistons}, latéraux
+très offensifs, et placent près du milieu défensif des \emph{mezzalas},
+milieux relayeurs qui se décalent vers le côté. Plus largement, chaque
+championnat et chaque entraîneur façonne par ses consignes le rôle de ses
+milieux.
+
+% ======================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+
+\begin{resultat}
+Les statistiques par 90 minutes dessinent bien des profils de jeu, et ces
+profils ne recoupent qu'en partie le poste officiel : 71,0~\% des joueurs
+sont classés avec leur poste, contre 42,6~\% sans information. Le poste
+décrit bien les défenseurs axiaux et les avant-centres, mais il cache
+plusieurs styles chez les latéraux, les attaquants de couloir et surtout
+les milieux.
+\end{resultat}
+
+Ces écarts se concentrent sur deux groupes. Les 251 défenseurs classés avec
+les milieux sont surtout des latéraux (78,5~\%), qui reçoivent et portent
+le ballon nettement plus que le défenseur moyen, et à qui le fichier attribue
+plus souvent un second poste offensif. Chez les 490 milieux, qui portent
+tous la même étiquette, nous distinguons quatre styles (organisateurs,
+milieux offensifs, récupérateurs et relayeurs) que ce second poste ne
+suffit pas à retrouver. Le poste n'est pas une étiquette vide pour autant.
+Il explique plus de la moitié de la variance des dégagements ou des tirs,
+et il structure le premier axe de l'ACP ($\eta^2 = 0{,}572$).
+
+\paragraph{Limites.}
+Le $R^2$ des classes reste proche de 0,5 ; les profils se recouvrent, et un
+joueur proche d'une frontière pourrait changer de classe. Le football
+actuel accentue sans doute ce recouvrement. Dans des équipes qui gardent
+longtemps le ballon, les défenseurs relancent, les latéraux attaquent et
+les milieux défendent haut, si bien que les styles forment un continuum
+plutôt que des groupes séparés. Les $k$-means, qui cherchent des classes
+bien distinctes, tracent alors des frontières au milieu de joueurs qui se
+ressemblent. Les statistiques décrivent d'ailleurs ce que fait le
+joueur avec le ballon et dans les duels, pas son placement ni le système
+de son équipe, et une autre sélection de variables actives donnerait
+d'autres profils.
+
+Le seuil de 900 minutes, qui écarte 45~\% des individus, laisse de côté
+les remplaçants et les jeunes joueurs tout en donnant plus de poids aux
+défenseurs. Ces remplaçants sont surtout des joueurs offensifs : des
+980 joueurs de champ titularisés dans moins de la moitié de leurs matchs,
+38,8~\% sont milieux et 38,7~\% attaquants, contre 22,6~\% de
+défenseurs. Les profils des joueurs qui entrent en cours de match,
+peut-être différents, échappent ainsi à l'analyse. Les classes ne
+bougent pourtant presque pas quand ce seuil monte à 1\,350 minutes :
+99,1~\% des joueurs présents dans les deux analyses gardent leur classe.
+
+Une question reste ouverte, que nos données ne tranchent pas : si
+inégalement répartis entre la Serie A et la Ligue 1, les relayeurs
+forment peut-être moins un style de joueur que la trace d'un style
+d'équipe.
+
+% ======================================================================
+\section*{Annexe : codes R utilisés}
+\addcontentsline{toc}{section}{Annexe : codes R utilisés}
+\label{sec:scripts}
+
+Le code tient dans un script unique, \texttt{projet\_foot.R}, fourni à
+part avec le jeu de données. Il s'exécute d'un seul tenant, de haut en bas,
+depuis le dossier qui contient \texttt{donnees/}, et crée lui-même les
+dossiers \texttt{resultats/} (sorties chiffrées) et \texttt{figures/}
+(graphiques). Ses six parties suivent le plan du rapport : préparation,
+univariée, bivariées, ACP, clustering et compléments.
+Les extraits ci-dessous, repris tels quels du script (numéros de lignes
+indiqués), montrent les étapes de la méthode du cours ; les graphiques et
+les sorties secondaires sont omis.
+
+\extrait{projet_foot.R}{partie 1, import, cohérence, qualitatives, calcul par 90 minutes}{45-47,82-91,94-99,107-112,114-117,123,126-130}
+\extrait{projet_foot.R}{partie 2, résumés numériques, taux de sélection, moustaches de Tukey}{196-200,206-210,224-236}
+\extrait{projet_foot.R}{partie 3, méthode en 7 points, modèle log, rapport de corrélation, $\chi^2$}{358-393,406,414-417,474-480,510-523}
+\extrait{projet_foot.R}{partie 4, variables actives et ACP}{567-571,577-582,592-601,609-613,617-618,625-630}
+\extrait{projet_foot.R}{partie 5, CAH puis $k$-means, choix de $k$, classes $\times$ postes}{757-781,800-806,812-814,847,852-857}
+\extrait{projet_foot.R}{partie 6, troncature des postes}{1126-1136}
+
+\end{document}
